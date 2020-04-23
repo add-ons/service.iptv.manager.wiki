@@ -21,7 +21,7 @@ Unfortunately this interface does not allow for returning information to the req
 
 Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python datastructures.
 
-**Usable for service &rarrow; add-on communication**
+**Usable for service → add-on communication**
 
 ### RunPlugin
 Typically add-ons are being called through the RunPlugin interface which accepts a plugin://-type URL.
@@ -30,14 +30,14 @@ Unfortunately this interface does not allow for returning information to the req
 
 Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python datastructures.
 
-**Usable for service &rarrow; add-on communication**
+**Usable for service → add-on communication**
 
 ### JSON-RPC
 Unlike RunScript and RunAddon, JSON-RPC is a mechanism that supports returning information to the requester. Unfortunately, JSON-RPC requires the receiver to have a service running, and therefore is not a suitable candidate for calling an add-on as it would require add-ons to have a service running. We do not want to impose this complexity on add-on developers.
 
 JSON-RPC could be a mechanism for an add-on to return information to the IPTV Manager service.
 
-**Usable for add-on &rarrow; service communication**
+**Usable for add-on → service communication**
 
 ### Named pipes
 If we have a mechanism to tell the add-on to subscribe to a named pipe, we could have the add-on send information over a named pipe back to the IPTV Service.
@@ -51,14 +51,14 @@ Another option we have is to write data to a **tmpfs** based file-system. We nee
 
 There is no data limit and service can communicate the location via another mechanism.
 
-**Usable for add-on &rarrow; service communication**
+**Usable for add-on → service communication**
 
 ### HTTP-based communication
 Another option is that the IPTV Manager starts an HTTP-webserver in order for add-ons to communicate data back.
 
 There is no data limit and the service can communicate the location via another mechanism.
 
-**Usable for add-on &rarrow; service communication**
+**Usable for add-on → service communication**
 
 
 ## Possible solutions for inter-addon communication
