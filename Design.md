@@ -11,6 +11,60 @@ The IPTV Manager design is based on the following requirements:
 **Nice to have:**
 - Add-ons with static streaming URLs could drop channels in a file and be done with it (poor man's integration)
 
+
+## Subscription
+The first task for the IPTV Manager is to determine which add-on has support for IPTV Manager. One option would be for the add-on to register with the IPTV Manager, but that is cumbersome (when does an add-on do this?). Another option is to advertise this information to IPTV Manager:
+
+### Require **service.iptv.manager** in addon.xml
+This is the cleanest option. The add-on advertises it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
+
+However at the moment there is no Kodi interface to check for requirements, which means we have to read addon.xml files from add-ons which is in violation of kodidev rules.
+
+### Advertise from settings.xml
+Another option is to advertise support through the settings.xml. A standard could state:
+- iptv.enabled *-- When this exists, IPTV Manager is supported by the add-on*
+- iptv.channels_url *-- The add-on advertises the URL to request for channels*
+- iptv.epg_url *-- The add-on advertises the URL to request for EPG data*
+
+
+### Advertise using iptv.json in add-on directory
+We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information lile:
+```json
+{
+    "version": 1,
+    "channels_url": "plugin://plugin.video.example/iptv/channels?output=$FILE",
+    "epg_url": "plugin://plugin.video.example/iptv/epg?output=$FILE"
+}
+```
+
+The upside here is that for simple add-ons the add-on could expose other information as well, like the channel list:
+```json
+{
+    "version": 1,
+    "channels": [
+        {
+            "id": "channel-one.be",
+            "name": "Channel One",
+            "logo": "resources/logos/channel-one.png",
+            "stream": "plugin://plugin.video.example/stream/channel-one"
+        },
+        {
+            "id": "channel-two.be",
+            "name": "Channel Two",
+            "logo": "https://www.example.com/logos/channel-two.png",
+            "stream": "https://www.example.com/steams/channel-two.m3u8"
+        },
+        {
+            "id": "radio-one.be",
+            "name": "Radio One",
+            "logo": "resources/logos/radio-one.png",
+            "stream": "plugin://plugin.video.example/stream/radio-one",
+            "radio": true
+        }
+    ]
+}
+```
+
 ## Inter-addon communication
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
 
