@@ -1,18 +1,18 @@
 ## Requirements
-The IPTV Manager design follows the following requirements
+The IPTV Manager design is based on the following requirements:
 
-Mandatory:
+**Mandatory:**
 - The add-on should not require a service to subscribe to IPTV Manager
 - The interface that add-ons must use should be simple and clean
 - Add-ons may subscribe to VOD services and do not necessarily use XMLTV content internally
 - We need to support add-ons using path-based (/iptv/channels) as well as query strings (?iptv=channels) routing
 - Do not write information to SD cards
 
-Nice to have:
+**Nice to have:**
 - Add-ons with static streaming URLs could drop channels in a file and be done with it (poor man's integration)
 
 ## Inter-addon communication
-One problem in Kodi currently is communication between two add-ons that may not be running.
+One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
 
 ### RunScript
 One option is to call an add-on by an exposed script.
