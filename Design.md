@@ -138,27 +138,26 @@ This information that needs to be exchanged is pretty limited.
 - Easy for add-ons to integrate in Python
 - Extensible
 
-#### M3U *-- supported*
+#### M3U
 - Known standard
 - Used by iptvsimple natively
 - Requires parsing in IPTV Manager
 
 ### EPG
-#### JSON (custom)
+#### JSON (custom) *-- preferred*
 - Easy for add-ons to integrate in Python
 - Extensible
 
-#### XMLTV *-- supported*
+#### XMLTV
 - Known standard
 - Used by iptvsimple natively
 - Requires parsing in IPTV Manager
 - Some add-ons may have this information already in XMLTV format
 
 #### JSON (XMLTV-based using badgerfish or abdera) *-- preferred*
-- Easy for add-ons to integrate in Python
-- Extensible
 - Maps to XMLTV, which is used by iptvsimple natively
 - Known standard
+- Cumbersome as integration
 
 ```json
 {
@@ -198,6 +197,7 @@ This information that needs to be exchanged is pretty limited.
                 "$": "Jordan's Queen Rania has made job creation a priority to help curb the staggering unemployment rates among youths in the Middle East.",
               },
               "date": "20080711"
+            }
           ]
         }
     ]
