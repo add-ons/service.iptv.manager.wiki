@@ -81,7 +81,7 @@ This information that needs to be exchanged is pretty limited.
 - Easy for add-ons to integrate in Python
 - Extensible
 
-#### M3U *-- supported**
+#### M3U *-- supported*
 - Known standard
 - Used by iptvsimple natively
 - Requires parsing in IPTV Manager
