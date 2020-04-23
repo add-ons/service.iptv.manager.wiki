@@ -56,7 +56,7 @@ There is no data limit and service can communicate the location via another mech
 ### HTTP-based communication
 Another option is that the IPTV Manager starts an HTTP-webserver in order for add-ons to communicate data back.
 
-There is no data limit and the service can communicate the location via another mechanism.
+There is no data limit and the service can communicate the location via another mechanism. The only concern we have that it complicates the service with another mechanism that should not be needed for inter-addon communication.
 
 **Usable for add-on → service communication**
 
@@ -68,7 +68,7 @@ There is no data limit and the service can communicate the location via another 
 - RunScript
 
 ### Communication back from add-on to service
-- File-based *-- preferred but may violate kodidev rules for Kodi add-ons*
+- File-based *-- preferred, but may violate kodidev rules for Kodi add-ons*
 - HTTP-based
 
 
