@@ -18,7 +18,7 @@ The first task for the IPTV Manager is to determine which add-on has support for
 ### Require **service.iptv.manager** in addon.xml
 This is the cleanest option. The add-on advertises it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
 
-However at the moment there is no Kodi interface to check for requirements, which means we have to read addon.xml files from add-ons which is **in violation of kodidev rules**.
+> **NOTE:** However at the moment there is no Kodi interface to check for requirements, which means we have to read addon.xml files from add-ons which is **in violation of kodidev rules**.
 
 ### Advertise from settings.xml
 Another option is to advertise support through the settings.xml. A standard could state:
@@ -37,7 +37,7 @@ We could also scan add-on directories for a standardized *iptv.json* file in the
 }
 ```
 
-Since this means we also have to scan add-on directories, this would also be **in violation of kodidev rules**.
+> **NOTE:** Since this means we also have to scan add-on directories, this would also be **in violation of kodidev rules**.
 
 The upside here is that for simple add-ons the add-on could expose other information as well, like the channel list:
 ```json
