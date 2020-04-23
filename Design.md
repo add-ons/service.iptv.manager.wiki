@@ -200,6 +200,7 @@ This information that needs to be exchanged is pretty limited.
             }
           ]
         }
+      }
     ]
   }
 }
