@@ -190,7 +190,7 @@ This information that needs to be exchanged is pretty limited.
             {
               "title": {
                 "@lang": "en",
-                "$": Now on PBS"
+                "$": "Now on PBS"
               },
               "desc": {
                 "@lang": "en",
