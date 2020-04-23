@@ -18,13 +18,13 @@ The first task for the IPTV Manager is to determine which add-on has support for
 ### Require **service.iptv.manager** in addon.xml
 This is the cleanest option. The add-on advertises it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
 
-> **NOTE:** However at the moment there is no Kodi interface to check for requirements, which means we have to read addon.xml files from add-ons which is **in violation of kodidev rules**.
+> **NOTE:** However at the moment there is no Kodi interface to check for requirements, which means we have to read *addon.xml* files from add-ons which is **in violation of kodidev rules**.
 
 ### Advertise from settings.xml
-Another option is to advertise support through the settings.xml. A standard could state:
-- iptv.enabled *-- When this exists, IPTV Manager is supported by the add-on*
-- iptv.channels_url *-- The add-on advertises the URL to request for channels*
-- iptv.epg_url *-- The add-on advertises the URL to request for EPG data*
+Another option is to advertise support through the settings.xml as hidden settings. A standard could state:
+- **iptv.enabled** *-- When this exists, IPTV Manager is supported by the add-on*
+- **iptv.channels_url** *-- The add-on advertises the URL to request for channels*
+- **iptv.epg_url** *-- The add-on advertises the URL to request for EPG data*
 
 
 ### Advertise using iptv.json in add-on directory
