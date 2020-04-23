@@ -26,9 +26,10 @@ Another option is to advertise support through the settings.xml as hidden settin
 - **iptv.channels_url** *-- The add-on advertises the URL to request for channels*
 - **iptv.epg_url** *-- The add-on advertises the URL to request for EPG data*
 
+IPTV Manager would scan each add-on's settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
 ### Advertise using iptv.json in add-on directory
-We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information lile:
+We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information like:
 ```json
 {
     "version": 1,
