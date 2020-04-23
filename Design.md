@@ -154,8 +154,53 @@ This information that needs to be exchanged is pretty limited.
 - Requires parsing in IPTV Manager
 - Some add-ons may have this information already in XMLTV format
 
-#### JSON (XMLTV-based) *-- preferred*
+#### JSON (XMLTV-based using badgerfish or abdera) *-- preferred*
 - Easy for add-ons to integrate in Python
 - Extensible
 - Maps to XMLTV, which is used by iptvsimple natively
 - Known standard
+
+```json
+{
+  "tv": {
+    "@source-info": "http://www.schedulesdirect.org/",
+    "@source-info-name": "Schedules Direct",
+    "$": [
+      {
+        "channel": {
+          "@id": "vrt.nu.een",
+          "display-name": "Eén",
+          "icon": {
+            "src": "https://foo.bar/logos/een.png"
+          },
+        },
+      }, {
+        "channel": {
+          "@id": "vrt.nu.canvas",
+          "display-name": "Canvas",
+          "icon": {
+            "src": "https://foo.bar/logos/canvas.png"
+          }
+        }
+      }, {
+        "programme": {
+          "@start": "20080715003000 -0600",
+          "@stop": "20080715010000 -0600",
+          "@channel": "vrt.nu.een",
+          "$": [
+            {
+              "title": {
+                "@lang": "en",
+                "$": Now on PBS"
+              },
+              "desc": {
+                "@lang": "en",
+                "$": "Jordan's Queen Rania has made job creation a priority to help curb the staggering unemployment rates among youths in the Middle East.",
+              },
+              "date": "20080711"
+          ]
+        }
+    ]
+  }
+}
+```
