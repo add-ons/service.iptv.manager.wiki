@@ -154,10 +154,10 @@ This information that needs to be exchanged is pretty limited.
 - Requires parsing in IPTV Manager
 - Some add-ons may have this information already in XMLTV format
 
-#### JSON (XMLTV-based using badgerfish or abdera) *-- preferred*
+#### JSON (XMLTV-based using Badgerfish or Abdera)
 - Maps to XMLTV, which is used by iptvsimple natively
 - Known standard
-- Cumbersome as integration
+- Cumbersome for integration
 
 ```json
 {
