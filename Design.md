@@ -94,7 +94,9 @@ Unlike RunScript and RunAddon, JSON-RPC is a mechanism that supports returning i
 
 JSON-RPC could be a mechanism for an add-on to return information to the IPTV Manager service.
 
-**Usable for add-on → service communication**
+> **NOTE:** We identified a problem for using JSON-RPC for transferring large amounts of data. The amount of memory claimed does not seem to be released, we also found that there is no maximum limit, but too large payloads crashes Kodi.
+
+**~Usable for add-on → service communication~**
 
 ### Named pipes
 If we have a mechanism to tell the add-on to subscribe to a named pipe, we could have the add-on send information over a named pipe back to the IPTV Service.
