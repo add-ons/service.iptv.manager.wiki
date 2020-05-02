@@ -1,4 +1,4 @@
-The JSONCHAN format is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata.
+The JSON-M3U format is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata in JSON format.
 
 ## Original M3U8 standard
 The M3U8 standard used contains the following metadata:
@@ -14,10 +14,13 @@ The M3U8 standard used contains the following metadata:
 | **group-title** | Optional  | A channel's group title
 | **radio**       | Optional  | If this is a Radio channel, set to `true`
 
-## New JSONCHAN standard
-The JSONCHAN v1 format maps the above information in its own JSON-format.
+> NOTE: Other keys exist and this standard can easily be extended or reused with more metadata where needed.
 
-The JSON structure is a list of dictionaries, with each dictionary consisting of the following information:
+## New JSON-M3U standard
+The JSON-M3U v1 format maps the above information in its own JSON-format.
+
+The JSON structure for the playlist is a list of dictionaries, with each dictionary consisting of the following information:
+
 | Channel key     | Needed?   | M3U8 map          | Description
 |-----------------|-----------|-------------------|-----------------------------------------------
 | **id**          | Mandatory | tvg-id            | A unique id
@@ -29,37 +32,39 @@ The JSON structure is a list of dictionaries, with each dictionary consisting of
 | **radio**       | Optional  | radio             | Is this a Radio channel? (defaults to `false`)
 | **runtime**     | Optional    | *runtime*         | The runtime length of the stream (defaults to `-1`)
 
-A typical JSONCHAN file would look like this:
+A typical JSON-M3U file would look like this:
 ```json
-[
-  {
-    "id": "vrt-een",
-    "name": "Eén",
-    "stream": "plugin://plugin.video.vrt.nu/play/id/vualto_een_geo",
-    "logo": "https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png",
-    "group": "VRT NU",
-    "radio": false
-  },
-  {
-    "id": "vrt-radio1",
-    "name": "Radio 1",
-    "stream": "http://icecast.vrtcdn.be/radio1-high.mp3",
-    "logo": "https://images.vrt.be/height100/logos/radio1.png",
-    "group": "VRT Radio",
-    "radio": true
-  }
-]
+{
+  "version": 1,
+  "playlist": [
+    {
+      "id": "vrt-een",
+      "name": "Eén",
+      "stream": "plugin://plugin.video.vrt.nu/play/id/vualto_een_geo",
+      "logo": "https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png",
+      "group": "VRT NU",
+      "radio": false
+    },
+    {
+      "id": "vrt-radio1",
+      "name": "Radio 1",
+      "stream": "http://icecast.vrtcdn.be/radio1-high.mp3",
+      "logo": "https://images.vrt.be/height100/logos/radio1.png",
+      "group": "VRT Radio",
+      "radio": true
+    }
+  ]
+}
 ```
 
-### stream
-The `stream` value could be:
+### url
+The `url` value could be:
 - an internet URL pointing to an actual stream
   (e.g. `http://icecast.vrtcdn.be/radio1-high.mp3`
 - a local file (either absolute or relative)
 - a Kodi plugin URL pointing to an add-on entry that starts playing the channel
   (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
   **(Kodi-specific)**
-
 
 ### logo
 The `logo` value could be:
