@@ -1,4 +1,4 @@
-The JSON-M3U format (aka. json-streams) is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata in JSON format.
+The JSON-M3U format (aka. json streams) is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata in JSON format.
 
 *This is a draft for version 1 of the standard.*
 
