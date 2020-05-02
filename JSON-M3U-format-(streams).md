@@ -38,14 +38,14 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
 | Stream key  | Needed?   | Description
 |-------------|-----------|-----------------------------------------------
-| **name**    | Mandatory | The display name  *→ M3U8 name / tvg-name*
-| **stream**  | Mandatory | The location of the file or stream  *→ M3U8 stream*
-| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`  *→ M3U8 runtime*
-| **preset**  | Optional  | The (channel's) preset number  *→ tvg-chno*
-| **id**      | Optional  | A unique id that maps to EPG data  *→ tvg-id*
-| **logo**    | Optional  | The stream logo  *→ tvg-logo*
-| **group**   | Optional  | The group name (typically the network or add-on name)  *→ group-title*
-| **radio**   | Optional  | Is this a Radio channel? Defaults to `false`  *→ radio*
+| **name**    | Mandatory | The display name<br>*→ maps to M3U8 name / tvg-name*
+| **stream**  | Mandatory | The location of the file or stream<br>*→ maps to M3U8 stream*
+| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`<br>*→ maps to M3U8 runtime*
+| **preset**  | Optional  | The (channel's) preset number<br>*→ maps to tvg-chno*
+| **id**      | Optional  | A unique id that maps to EPG data<br>*→ maps to tvg-id*
+| **logo**    | Optional  | The stream logo<br>*→ maps to tvg-logo*
+| **group**   | Optional  | The group name (typically the network or add-on name)<br>*→ maps to group-title*
+| **radio**   | Optional  | Is this a Radio channel? Defaults to `false`<br>*→ maps to radio*
 
 ### Example
 A typical JSON-M3U file would look like this:
