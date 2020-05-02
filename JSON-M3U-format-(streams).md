@@ -21,6 +21,15 @@ The M3U8 standard used contains the following metadata:
 
 > NOTE: Other keys exist and this standard can easily be extended or reused with more metadata where needed.
 
+### Example
+```m3u8
+#EXTM3U
+#EXTINF:-1 tvg-name="Eén kanaal" group-title="VRT NU" tvg-logo="https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png",Eén
+plugin://plugin.video.vrt.nu/play/id/vualto_een_geo
+
+#EXTINF:-1 radio="true" tvg-name="Radio 1 Classics" group-title="VRT Radio" tvg-logo="https://images.vrt.be/height100/logos/radio1.png",Radio 1
+http://icecast.vrtcdn.be/radio1_classics_high.mp3
+```
 
 ## New JSON-M3U standard
 The JSON-M3U v1 format maps the above information in its own JSON-format.
@@ -38,6 +47,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 | **group**   | Optional  | The group name (typically the network or add-on name)  *→ group-title*
 | **radio**   | Optional  | Is this a Radio channel? Defaults to `false`  *→ radio*
 
+### Example
 A typical JSON-M3U file would look like this:
 ```json
 {
@@ -63,7 +73,7 @@ A typical JSON-M3U file would look like this:
 }
 ```
 
-### stream
+#### stream
 The `stream` value could be:
 - a local file (either absolute or relative)
 - an internet URL pointing to an actual stream
@@ -72,7 +82,7 @@ The `stream` value could be:
   (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
   **(Kodi-specific)**
 
-### logo
+#### logo
 The `logo` value could be:
 - a local file (either absolute or relative)
 - an internet URL hosting the channel logo
