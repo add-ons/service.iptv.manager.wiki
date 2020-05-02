@@ -22,10 +22,10 @@ The JSON structure is a list of dictionaries, with each dictionary consisting of
 | **id**          | Mandatory | tvg-id            | A unique id
 | **name**        | Mandatory | tvg-name / *name* | The display name
 | **stream**      | Mandatory | *url*             | The URL to the stream
-| **preset**      | Optional  | *preset*          | The preset number *(defaults to `-1`)*
+| **preset**      | Optional  | *preset*          | The preset number (defaults to `-1`)
 | **logo**        | Optional  | tvg-logo          | The channel logo
 | **group**       | Optional  | group-title       | The group name (typically the network or add-on name)
-| **radio**       | Optional  | radio             | Set to `true` when this is a Radio channel
+| **radio**       | Optional  | radio             | Is this a Radio channel? (defaults to `false`)
 
 A typical JSONCHAN file would look like this:
 ```json
