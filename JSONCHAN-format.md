@@ -6,7 +6,8 @@ The M3U8 standard used contains the following metadata:
 |-----------------|-----------|---------------------------------------------------------
 | ***name***      | Mandatory | The M3U8 name for this channel's stream
 | ***url***       | Mandatory | The M3U8 url for this channel's stream
-| ***preset***    | Optional  | The M3U8 id for this channel's stream (defaults to `-1`)
+| ***runtime***   | Mandatory | The M3U8 runtime for this channel's stream (-1 for live streams)
+| **tvg-chno**    | Optional  | The M3U8 channel number
 | **tvg-id**      | Optional  | A unique text id for this channel
 | **tvg-name**    | Optional  | A display name for this channel
 | **tvg-logo**    | Optional  | A channel logo
@@ -21,11 +22,12 @@ The JSON structure is a list of dictionaries, with each dictionary consisting of
 |-----------------|-----------|-------------------|-----------------------------------------------
 | **id**          | Mandatory | tvg-id            | A unique id
 | **name**        | Mandatory | tvg-name / *name* | The display name
-| **stream**      | Mandatory | *url*             | The URL to the stream
-| **preset**      | Optional  | *preset*          | The preset number (defaults to `-1`)
+| **url**         | Mandatory | *url*             | The location of the file or stream
+| **preset**      | Optional  | tvg-chno          | The preset number
 | **logo**        | Optional  | tvg-logo          | The channel logo
 | **group**       | Optional  | group-title       | The group name (typically the network or add-on name)
 | **radio**       | Optional  | radio             | Is this a Radio channel? (defaults to `false`)
+| **runtime**     | Optional    | *runtime*         | The runtime length of the stream (defaults to `-1`)
 
 A typical JSONCHAN file would look like this:
 ```json
@@ -51,10 +53,19 @@ A typical JSONCHAN file would look like this:
 
 ### stream
 The `stream` value could be:
-- an internet URL pointing to an actual stream (e.g. `http://icecast.vrtcdn.be/radio1-high.mp3`
-- A kodi `plugin://` URL pointing to an add-on entry that starts playing the channel (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
+- an internet URL pointing to an actual stream
+  (e.g. `http://icecast.vrtcdn.be/radio1-high.mp3`
+- a local file (either absolute or relative)
+- a Kodi plugin URL pointing to an add-on entry that starts playing the channel
+  (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
+  **(Kodi-specific)**
+
 
 ### logo
 The `logo` value could be:
-- an internet URL hosting the channel logo (e.g. `https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png`)
-- a local file, typically shipping with an add-on (e.g. `special://home/addons/plugin.video.vtm.go/resources/logos/vtm.png`)
+- an internet URL hosting the channel logo
+  (e.g. `https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png`)
+- a local file (either absolute or relative)
+- a Kodi special URL, typically shipping with an add-on
+  (e.g. `special://home/addons/plugin.video.vtm.go/resources/logos/vtm.png`)
+  **(Kodi-specific)**
