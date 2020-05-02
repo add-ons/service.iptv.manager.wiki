@@ -2,6 +2,7 @@ The JSON-M3U format (aka. json streams) is an alternative format for the M3U8 fo
 
 *This is a draft for version 1 of the standard.*
 
+
 ## Original M3U8 standard
 M3U (MP3 URL) is a computer file format for a multimedia playlist. One common use of the M3U file format is creating a single-entry playlist file pointing to a stream on the Internet. The created file provides easy access to that stream and is often used in downloads from a website, for emailing, and for listening to Internet radio. (see [Wikipedia](https://en.wikipedia.org/wiki/M3U))
 
@@ -20,21 +21,22 @@ The M3U8 standard used contains the following metadata:
 
 > NOTE: Other keys exist and this standard can easily be extended or reused with more metadata where needed.
 
+
 ## New JSON-M3U standard
 The JSON-M3U v1 format maps the above information in its own JSON-format.
 
 The JSON structure for the playlist is a list of dictionaries, with each dictionary consisting of the following information:
 
-| Channel key     | Needed?   | M3U8 map          | Description
-|-----------------|-----------|-------------------|-----------------------------------------------
-| **name**        | Mandatory | *name* / tvg-name | The display name
-| **stream**      | Mandatory | *stream*          | The location of the file or stream
-| **runtime**     | Optional  | *runtime*         | The runtime length of the stream (defaults to `-1`)
-| **chno**        | Optional  | tvg-chno          | The (channel's) preset number
-| **id**          | Optional  | tvg-id            | A unique id that maps to EPG data
-| **logo**        | Optional  | tvg-logo          | The channel logo
-| **group**       | Optional  | group-title       | The group name (typically the network or add-on name)
-| **radio**       | Optional  | radio             | Is this a Radio channel? (defaults to `false`)
+| Stream key  | Needed?   | Description
+|-------------|-----------|-----------------------------------------------
+| **name**    | Mandatory | The display name  *→ M3U8 name / tvg-name*
+| **stream**  | Mandatory | The location of the file or stream  *→ M3U8 stream*
+| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`  *→ M3U8 runtime*
+| **preset**  | Optional  | The (channel's) preset number  *→ tvg-chno*
+| **id**      | Optional  | A unique id that maps to EPG data  *→ tvg-id*
+| **logo**    | Optional  | The stream logo  *→ tvg-logo*
+| **group**   | Optional  | The group name (typically the network or add-on name)  *→ group-title*
+| **radio**   | Optional  | Is this a Radio channel? Defaults to `false`  *→ radio*
 
 A typical JSON-M3U file would look like this:
 ```json
@@ -63,18 +65,18 @@ A typical JSON-M3U file would look like this:
 
 ### stream
 The `stream` value could be:
+- a local file (either absolute or relative)
 - an internet URL pointing to an actual stream
   (e.g. `http://icecast.vrtcdn.be/radio1-high.mp3`
-- a local file (either absolute or relative)
 - a Kodi plugin URL pointing to an add-on entry that starts playing the channel
   (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
   **(Kodi-specific)**
 
 ### logo
 The `logo` value could be:
+- a local file (either absolute or relative)
 - an internet URL hosting the channel logo
   (e.g. `https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png`)
-- a local file (either absolute or relative)
 - a Kodi special URL, typically shipping with an add-on
   (e.g. `special://home/addons/plugin.video.vtm.go/resources/logos/vtm.png`)
   **(Kodi-specific)**
@@ -83,10 +85,12 @@ The `logo` value could be:
 ## Kodi IPTV Manager
 This standard was designed to be used by Kodi's IPTV Manager but strives to become a more complete alternative for the existing M3U format. Therefore this can be extended to new functionality when this is needed.
 
-The Kodi IPTV Manager only supports the following keys for each stream:
+Kodi's IPTV Manager uses the JSON M3U format for listing TV and Radio channels (IP TV streams) only. For that reason it  only supports the following keys for each stream:
 - **name** (mandatory)
 - **stream** (mandatory)
 - **id** *(needed when EPG data is available)*
 - **logo** *(uses add-on logo when missing)*
 - **group** *(uses add-on name when missing)*
 - **radio** *(when the stream is a radio stream)*
+
+Currently the keys **preset** and **runtime** will be unused/ignored (**runtime** will be set to `-1` by IPTV Manager).
