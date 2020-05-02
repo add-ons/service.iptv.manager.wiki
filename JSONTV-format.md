@@ -1,0 +1,95 @@
+The JSONTV format is an alternative format for the XMLTV format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channel EPG data with all required metadata.
+
+*This is a draft for version 1 of the standard.*
+
+## Original XMLTV standard
+
+### Example
+> **TBD:** Update below example with real content
+
+```xml
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE tv SYSTEM "xmltv.dtd">
+
+<tv source-info-url="http://www.schedulesdirect.org/" source-info-name="Schedules Direct" generator-info-name="XMLTV/$Id: tv_grab_na_dd.in,v 1.70 2008/03/03 15:21:41 rmeden Exp $" generator-info-url="http://www.xmltv.org/">
+  <channel id="vrt-een">
+    <display-name>VRT Eén</display-name>
+    <display-name>Eén</display-name>
+    <icon src="file://C:\Perl\site/share/xmltv/icons/KERA.gif" />
+  </channel>
+  <channel id="vrt-radio1">
+    <display-name>VRT Radio 1</display-name>
+    <display-name>VRT Radio1</display-name>
+    <display-name>Radio 1</display-name>
+    <icon src="file://C:\Perl\site/share/xmltv/icons/KTVT.gif" />
+  </channel>
+  <programme start="20080715003000 -0600" stop="20080715010000 -0600" channel="vrt-een">
+    <title lang="en">NOW on PBS</title>
+    <desc lang="en">Jordan's Queen Rania has made job creation a priority to help curb the staggering unemployment rates among youths in the Middle East.</desc>
+    <date>20080711</date>
+    <category lang="en">Newsmagazine</category>
+    <category lang="en">Interview</category>
+    <category lang="en">Public affairs</category>
+    <category lang="en">Series</category>
+    <episode-num system="dd_progid">EP01006886.0028</episode-num>
+    <episode-num system="onscreen">427</episode-num>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+    <previously-shown start="20080711000000" />
+    <subtitles type="teletext" />
+  </programme>
+  <programme start="20080715010000 -0600" stop="20080715023000 -0600" channel="I10436.labs.zap2it.com">
+    <title lang="en">Mystery!</title>
+    <sub-title lang="en">Foyle's War, Series IV: Bleak Midwinter</sub-title>
+    <desc lang="en">Foyle investigates an explosion at a munitions factory, which he comes to believe may have been premeditated.</desc>
+    <date>20070701</date>
+    <category lang="en">Anthology</category>
+    <category lang="en">Mystery</category>
+    <category lang="en">Series</category>
+    <episode-num system="dd_progid">EP00003026.0665</episode-num>
+    <episode-num system="onscreen">2705</episode-num>
+    <audio>
+      <stereo>stereo</stereo>
+    </audio>
+    <previously-shown start="20070701000000" />
+    <subtitles type="teletext" />
+  </programme>
+</tv>
+```
+
+## New JSONTV standard
+The JSONTV v1 format maps the XMLTV information in its own JSON format.
+
+### Example
+```json
+{
+  "version": 1,
+  "epg": {
+    "vrt-een": [
+      {
+        "start": "2020-04-01T12:45:00",
+        "stop": "2020-04-01T12:50:00",
+        "title": "My Show",
+        "description": "Description of My Show",
+        "subtitle": "Episode name for My Show",
+        "episode": "S01E05",
+        "image": "https://www.example.com/shows/my-show/s01e05.png",
+        "date": "2018-04-01"
+      }
+    ],
+    "vrt-radio1": [
+      {
+        "start": "2020-04-01T12:45:00",
+        "stop": "2020-04-01T12:50:00",
+        "title": "My Show",
+        "description": "Description of My Show",
+        "subtitle": "Episode name for My Show",
+        "episode": "S01E05",
+        "image": "https://www.example.com/shows/my-show/s01e05.png",
+        "date": "2018-04-01"
+      }
+    ]
+  }
+}
+```
