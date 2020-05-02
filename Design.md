@@ -40,33 +40,8 @@ We could also scan add-on directories for a standardized *iptv.json* file in the
 
 > **NOTE:** Since this means we also have to scan add-on directories, this would also be **in violation of kodidev rules**.
 
-The upside here is that for simple add-ons the add-on could expose other information as well, like the channel list:
-```json
-{
-    "version": 1,
-    "channels": [
-        {
-            "id": "channel-one.be",
-            "name": "Channel One",
-            "logo": "resources/logos/channel-one.png",
-            "stream": "plugin://plugin.video.example/stream/channel-one"
-        },
-        {
-            "id": "channel-two.be",
-            "name": "Channel Two",
-            "logo": "https://www.example.com/logos/channel-two.png",
-            "stream": "https://www.example.com/steams/channel-two.m3u8"
-        },
-        {
-            "id": "radio-one.be",
-            "name": "Radio One",
-            "logo": "resources/logos/radio-one.png",
-            "stream": "plugin://plugin.video.example/stream/radio-one",
-            "radio": true
-        }
-    ]
-}
-```
+The upside here is that for simple add-ons the add-on could expose other information as well from the **channels_url** pointing to a local [[JSON M3U format (streams)]]-formatted file.
+
 
 ## Inter-addon communication
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
@@ -76,7 +51,7 @@ One option is to call an add-on by an exposed script.
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
 
-Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python datastructures.
+Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python data structures.
 
 **Usable for service → add-on communication**
 
@@ -85,7 +60,7 @@ Typically add-ons are being called through the RunPlugin interface which accepts
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
 
-Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python datastructures.
+Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python data structures.
 
 **Usable for service → add-on communication**
 
@@ -146,9 +121,11 @@ This information that needs to be exchanged is pretty limited.
 - Requires parsing in IPTV Manager
 
 ### EPG
-#### JSON (custom) *-- preferred*
+#### JSONTV (new standard) *-- preferred*
 - Easy for add-ons to integrate in Python
 - Extensible
+
+> **NOTE:** More information on the new JSONTV standard is available from [[JSONTV format]].
 
 #### XMLTV
 - Known standard
