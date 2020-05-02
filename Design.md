@@ -112,8 +112,10 @@ There is no data limit and the service can communicate the location via another 
 This information that needs to be exchanged is pretty limited.
 
 #### JSON (custom) *-- preferred*
-- Easy for add-ons to integrate in Python
+- Convenient for add-ons to integrate in Python
 - Extensible
+
+> **NOTE:** More information on the new JSON M3U standard is available from [[JSON M3U format (streams)]].
 
 #### M3U
 - Known standard
@@ -122,7 +124,7 @@ This information that needs to be exchanged is pretty limited.
 
 ### EPG
 #### JSONTV (new standard) *-- preferred*
-- Easy for add-ons to integrate in Python
+- Convenient for add-ons to integrate in Python
 - Extensible
 
 > **NOTE:** More information on the new JSONTV standard is available from [[JSONTV format]].
