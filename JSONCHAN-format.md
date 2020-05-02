@@ -10,7 +10,7 @@ The M3U8 standard used contains the following metadata:
 | **tvg-id**      | Optional  | A unique text id for this channel
 | **tvg-name**    | Optional  | A display name for this channel
 | **tvg-logo**    | Optional  | A channel logo
-| **group-title** | Optional  | A channel's group title, we tend to group channels by their source (usually network or add-on)
+| **group-title** | Optional  | A channel's group title
 | **radio**       | Optional  | If this is a Radio channel, set to `true`
 
 ## New JSONCHAN standard
