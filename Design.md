@@ -29,15 +29,7 @@ Another option is to advertise support through the settings.xml as hidden settin
 IPTV Manager would check add-on settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
 ### Advertise using iptv.json in add-on directory
-We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information as simple as:
-```json
-{
-    "channels": "channels.json",
-    "version": 1
-}
-```
-
-or as complex as:
+We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information:
 ```json
 {
     "channels": "plugin://plugin.video.example/iptv/channels?output=$FILE",
@@ -48,8 +40,13 @@ or as complex as:
 
 > **NOTE:** Since this means we also have to scan add-on directories, this would be **in violation of kodidev rules** for inclusion in the official Kodi repository.
 
-The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file.
-
+The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file, which would not require any change to the add-on.
+```json
+{
+    "channels": "channels.json",
+    "version": 1
+}
+```
 
 ## Inter-addon communication
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
