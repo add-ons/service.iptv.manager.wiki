@@ -23,24 +23,32 @@ This is the cleanest option. The add-on advertises it (optionally) requires **se
 ### Advertise from settings.xml
 Another option is to advertise support through the settings.xml as hidden settings. A standard could state:
 - **iptv.enabled** *-- When this exists, IPTV Manager is supported by the add-on*
-- **iptv.channels_url** *-- The add-on advertises the URL to request for channels*
-- **iptv.epg_url** *-- The add-on advertises the URL to request for EPG data*
+- **iptv.channels** *-- The add-on advertises the URL to request for channels*
+- **iptv.epg** *-- The add-on advertises the URL to request for EPG data*
 
 IPTV Manager would scan each add-on's settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
 ### Advertise using iptv.json in add-on directory
-We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information like:
+We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information as simple as:
 ```json
 {
-    "version": 1,
-    "channels_url": "plugin://plugin.video.example/iptv/channels?output=$FILE",
-    "epg_url": "plugin://plugin.video.example/iptv/epg?output=$FILE"
+    "channels": "channels.json",
+    "version": 1
+}
+```
+
+or as complex as:
+```json
+{
+    "channels": "plugin://plugin.video.example/iptv/channels?output=$FILE",
+    "epg": "plugin://plugin.video.example/iptv/epg?output=$FILE",
+    "version": 1
 }
 ```
 
 > **NOTE:** Since this means we also have to scan add-on directories, this would also be **in violation of kodidev rules**.
 
-The upside here is that for simple add-ons the add-on could expose other information as well from the **channels_url** pointing to a local [[JSON M3U format (streams)]]-formatted file.
+The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file.
 
 
 ## Inter-addon communication
