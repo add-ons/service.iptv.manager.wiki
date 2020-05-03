@@ -2,11 +2,11 @@
 The IPTV Manager design is based on the following requirements:
 
 **Mandatory:**
-- The add-on should not require a service to subscribe to IPTV Manager
+- The add-on should not require a service to subscribe to IPTV Manager (i.e. it works with simple add-ons)
 - The interface that add-ons must use should be simple and clean
-- Add-ons may subscribe to VOD services and do not necessarily use XMLTV content internally
+- Add-ons may subscribe to VOD services and do not necessarily use XMLTV for EPG internally
 - We need to support add-ons using path-based (/iptv/channels) as well as query strings (?iptv=channels) routing
-- Do not write information to SD cards
+- Do not write information to SD cards to not wear them out
 
 **Nice to have:**
 - Add-ons with static streaming URLs could drop channels in a file and be done with it (poor man's integration)
@@ -46,7 +46,7 @@ or as complex as:
 }
 ```
 
-> **NOTE:** Since this means we also have to scan add-on directories, this would also be **in violation of kodidev rules**.
+> **NOTE:** Since this means we also have to scan add-on directories, this would be **in violation of kodidev rules**.
 
 The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file.
 
