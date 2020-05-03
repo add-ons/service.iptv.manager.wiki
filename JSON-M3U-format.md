@@ -1,4 +1,4 @@
-The JSON-M3U format (aka. json streams) is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata in JSON format.
+The JSON-M3U format (aka. json streams) is an alternative format for the M3U8 format (as used by Kodi's PVR [IPTV Simple add-on](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)) to list TV and Radio channels with all required metadata in JSON format.
 
 *This is a draft for version 1 of the standard.*
 
@@ -16,6 +16,7 @@ The M3U8 standard used contains the following metadata:
 | **tvg-id**      | Optional  | A TV guide text id (matching XMLTV EPG)
 | **tvg-name**    | Optional  | A TV guide display name
 | **tvg-logo**    | Optional  | a TV guide logo
+| **tvg-shift**   | Optional  | Defines the amount of time, in hours, to shift the EPG
 | **group-title** | Optional  | A group name this stream is part of
 | **radio**       | Optional  | If this is a Radio stream, set to `true`
 
@@ -40,10 +41,11 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 |-------------|-----------|-----------------------------------------------
 | **name**    | Mandatory | The display name<br>*→ maps to M3U8 name / tvg-name*
 | **stream**  | Mandatory | The location of the file or stream<br>*→ maps to M3U8 stream*
-| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`<br>*→ maps to M3U8 runtime*
-| **preset**  | Optional  | The (channel's) preset number<br>*→ maps to tvg-chno*
 | **id**      | Optional  | A unique id that maps to EPG data<br>*→ maps to tvg-id*
 | **logo**    | Optional  | The stream logo<br>*→ maps to tvg-logo*
+| **preset**  | Optional  | The (channel's) preset number<br>*→ maps to tvg-chno*
+| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`<br>*→ maps to M3U8 runtime*
+| **shift**   | Optional  | The shift in hours for the EPG
 | **group**   | Optional  | The group name (typically the network or add-on name)<br>*→ maps to group-title*
 | **radio**   | Optional  | Is this a Radio channel? Defaults to `false`<br>*→ maps to radio*
 
