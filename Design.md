@@ -16,9 +16,9 @@ The IPTV Manager design is based on the following requirements:
 The first task for the IPTV Manager is to determine which add-on has support for IPTV Manager. One option would be for the add-on to register with the IPTV Manager, but that is cumbersome (when does an add-on do this?). Another option is to advertise this information to IPTV Manager:
 
 ### Require **service.iptv.manager** in addon.xml
-This is the cleanest option. The add-on advertises it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
+This is the cleanest option. The add-on advertises that it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
 
-> **NOTE:** However at the moment there is no Kodi interface to check for requirements, which means we have to read *addon.xml* files from add-ons which is **in violation of kodidev rules**.
+> **NOTE:** However at the moment there is no Kodi interface to check for add-on requirements, which means we have to read *addon.xml* files from add-ons which is **in violation of kodidev rules** for inclusion in the official Kodi repository.
 
 ### Advertise from settings.xml
 Another option is to advertise support through the settings.xml as hidden settings. A standard could state:
@@ -26,7 +26,7 @@ Another option is to advertise support through the settings.xml as hidden settin
 - **iptv.channels_url** *-- The add-on advertises the URL to request for channels*
 - **iptv.epg_url** *-- The add-on advertises the URL to request for EPG data*
 
-IPTV Manager would scan each add-on's settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
+IPTV Manager would check add-on settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
 ### Advertise using iptv.json in add-on directory
 We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information as simple as:
@@ -46,7 +46,7 @@ or as complex as:
 }
 ```
 
-> **NOTE:** Since this means we also have to scan add-on directories, this would be **in violation of kodidev rules**.
+> **NOTE:** Since this means we also have to scan add-on directories, this would be **in violation of kodidev rules** for inclusion in the official Kodi repository.
 
 The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file.
 
@@ -68,7 +68,7 @@ Typically add-ons are being called through the RunPlugin interface which accepts
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
 
-Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python data structures.
+Arguments can be provided with this call but are limited to `sys.argv` data limits and may require serialization for sending python data structures, so we cannot use this for the add-on to return information by connection back to the service.
 
 **Usable for service → add-on communication**
 
@@ -88,6 +88,7 @@ The advantages of named pipes are that they do not require disk-based access and
 
 The downside is that they only work on Unix, so this is not acceptable as a solution.
 
+
 ### File-based communication
 Another option we have is to write data to a **tmpfs** based file-system. We need to avoid doing writes to an SD card, and most (if not all) systems with SD cards make use of **tmpfs** for `/tmp` which makes the a possible candidate.
 
@@ -95,10 +96,21 @@ There is no data limit and service can communicate the location via another mech
 
 **Usable for add-on → service communication**
 
+
+### Socket-based communication
+One way to avoid writing to disk and keep information in memory is by using sockets for communication. The service calls the add-on to request information and requests to get this information delivered to a specific (random) port. The add-on connects to the socket and dumps the requested information (channel listings and EPG).
+
+Doing socket communication in add-ons is not very complicated, but definitely something different than what add-on developers are probably used to.
+
+**Usable for add-on → service communication**
+
+
 ### HTTP-based communication
 Another option is that the IPTV Manager starts an HTTP-webserver in order for add-ons to communicate data back.
 
-There is no data limit and the service can communicate the location via another mechanism. The only concern we have that it complicates the service with another mechanism that should not be needed for inter-addon communication.
+There is no data limit and the service can communicate the location via another mechanism. The only concern we have that it complicates the service with another mechanism that should not be necessary for inter-addon communication.
+
+For add-ons this offers very simple integration (basically an HTTP POST request to send the requested data over).
 
 **Usable for add-on → service communication**
 
@@ -110,9 +122,9 @@ There is no data limit and the service can communicate the location via another 
 - RunScript
 
 ### Communication back from add-on to service
-- File-based *-- preferred, but may violate kodidev rules for Kodi add-ons*
+- File-based
+- Socket-based *-- preferred*
 - HTTP-based
-
 
 ## Data formats
 
