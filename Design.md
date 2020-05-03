@@ -23,8 +23,8 @@ This is the cleanest option. The add-on advertises it (optionally) requires **se
 ### Advertise from settings.xml
 Another option is to advertise support through the settings.xml as hidden settings. A standard could state:
 - **iptv.enabled** *-- When this exists, IPTV Manager is supported by the add-on*
-- **iptv.channels** *-- The add-on advertises the URL to request for channels*
-- **iptv.epg** *-- The add-on advertises the URL to request for EPG data*
+- **iptv.channels_url** *-- The add-on advertises the URL to request for channels*
+- **iptv.epg_url** *-- The add-on advertises the URL to request for EPG data*
 
 IPTV Manager would scan each add-on's settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
