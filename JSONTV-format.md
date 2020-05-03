@@ -3,6 +3,7 @@ The JSONTV format is an alternative format for the XMLTV format (as used by Kodi
 *This is a draft for version 1 of the standard.*
 
 ## Original XMLTV standard
+[XMLTV](http://wiki.xmltv.org/index.php/XMLTVFormat) is an XML based file format for describing TV listings. IPTV providers use XMLTV as the base reference template in their systems, and extend it internally according to their business needs.
 
 ### Example
 > **TBD:** Update below example with real content
