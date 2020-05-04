@@ -9,9 +9,10 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - ~Static file support~
 - ~Update IPTV Simple settings with explicit user consent~
 
-## Nice to have
+## Nice to haves
+- Integrate HTTP REST API for IPTV Simple (and maybe add-ons)
 - Support internet locations for channel listings and EPG information
 - Support M3U8 for channel listings
 - Support XMLTV for EPG information
-- Support merging user-supplied M3U8 files
-- Support for .gz and .xz XMLTV files
+- Support merging user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
+- Support for compressed (.gz and .xz) JSONTV and XMLTV files
