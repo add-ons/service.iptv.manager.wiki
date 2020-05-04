@@ -16,3 +16,4 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - Support XMLTV for EPG information
 - Support merging user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
 - Support for compressed (.gz and .xz) JSONTV and XMLTV files
+- Unit testing
