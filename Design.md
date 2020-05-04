@@ -203,6 +203,3 @@ This information that needs to be exchanged is pretty limited.
   }
 }
 ```
-
-## REST API for inter-addon communication
-So our best option for communication between add-ons and IPTV Manager is the use of a REST API where add-ons can dump Channels and EPG data on request.
