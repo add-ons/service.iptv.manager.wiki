@@ -19,6 +19,7 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - Support merging extra user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
 - Support for compressed (.gz and .xz) JSONTV and XMLTV files
 - Unit testing
+- Kodi v19 (Matrix) will support VOD playback from EPG (TV Guide) information
 
 ## Known hurdles
 - PVR IPTV Simple settings are currently being replaced (with user consent)
