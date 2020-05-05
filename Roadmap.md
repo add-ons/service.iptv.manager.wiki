@@ -10,10 +10,14 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - ~Update IPTV Simple settings with explicit user consent~
 
 ## Nice to haves
-- Integrate HTTP REST API for IPTV Simple (and maybe add-ons)
-- Support internet locations for channel listings and EPG information
+- Integrate HTTP REST API for IPTV Simple (and maybe also for add-ons)
+- Support internet locations for external channel listings and EPG information
 - Support M3U8 for channel listings
 - Support XMLTV for EPG information
-- Support merging user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
+- Support merging extra user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
 - Support for compressed (.gz and .xz) JSONTV and XMLTV files
 - Unit testing
+
+## Known hurdles
+- PVR IPTV Simple needs to be restarted to read new/changed content
+- PVR IPTV Simple settings are currently being replaced
