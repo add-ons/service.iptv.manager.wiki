@@ -8,6 +8,8 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - ~Export to M3U8 and XMLTV to support IPTV Simple~
 - ~Static file support~
 - ~Update IPTV Simple settings with explicit user consent~
+- ~Use add-on name as group name when group is missing~
+- ~Use add-on icon as logo when logo is missing~
 
 ## Nice to haves
 - Integrate HTTP REST API for IPTV Simple (and maybe also for add-ons)
