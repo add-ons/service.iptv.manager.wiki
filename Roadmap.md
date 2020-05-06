@@ -16,7 +16,7 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - Support internet locations for external channel listings and EPG information
 - Support M3U8 for channel listings
 - Support XMLTV for EPG information
-- Support merging extra user-supplied JSON-M3U, M3U8, JSONTV and XMLTV files
+- Support merging extra user-supplied channels, JSON-M3U, M3U8, JSONTV and XMLTV files
 - Support for compressed (.gz and .xz) JSONTV and XMLTV files
 - Unit testing
 - Kodi v19 (Matrix) will support VOD playback from EPG (TV Guide) information
