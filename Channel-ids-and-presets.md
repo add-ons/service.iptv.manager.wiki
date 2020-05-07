@@ -51,8 +51,7 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 |Radio 2 A                |radio2.be                 |911|914|801
 |Radio 2 L                |radio2.be                 |912|915|802
 |Radio 2 OV               |radio2.be                 |913|916|803
-|Radio 2 VB               |radio2.be                 |914|901|804
-|Radio 2 WV               |radio2.be                 |915|917|805
+|Radio 2 WV               |radio2.be                 |914|917|805
 |Klara Continuo           |klaracontinuo.be          |916|905|810
 |StuBru Tijdloze          |stubrutijdloze.be         |918|N/A|812
 |StuBru #ikluisterbelgisch|stubruikluisterbelgisch.be|919|N/A|N/A
