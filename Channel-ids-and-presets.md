@@ -26,6 +26,11 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 |VTM Kids                 |vtmkids.be                | 13| 34| 33
 |BVN                      |bvn.be                    |  ?|N/A|N/A
 |XITE                     |xite.be                   |  ?| 44|N/A
+|Sporza                   |sporza.be                 |801|N/A|N/A
+|VRTNWS                   |vrtnws.be                 |802|N/A|N/A
+|VRT Events 1             |vrtevents1.be             |851|N/A|N/A
+|VRT Events 2             |vrtevents2.be             |852|N/A|N/A
+|VRT Events 3             |vrtevents3.be             |853|N/A|N/A
 |Radio 1                  |radio1.be                 |901|900|800
 |Radio 2 VB               |radio2.be                 |902|901|804
 |Klara                    |klara.be                  |903|904|809
