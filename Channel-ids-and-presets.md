@@ -31,22 +31,22 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 |Klara                    |klara.be                  |903|904|809
 |StuBru                   |stubru.be                 |904|903|806
 |MNM                      |mnm.be                    |905|902|807
-|Radio 1 Classics         |radio1classics.be         |911|N/A|N/A
-|Radio 2 A                |radio2.be                 |912|914|801
-|Radio 2 L                |radio2.be                 |913|915|802
-|Radio 2 OV               |radio2.be                 |914|916|803
-|Radio 2 VB               |radio2.be                 |915|901|804
-|Radio 2 WV               |radio2.be                 |916|917|805
-|Klara Continuo           |klaracontinuo.be          |917|905|810
+|Radio 1 Classics         |radio1classics.be         |908|N/A|N/A
+|Radio 2 A                |radio2.be                 |911|914|801
+|Radio 2 L                |radio2.be                 |912|915|802
+|Radio 2 OV               |radio2.be                 |913|916|803
+|Radio 2 VB               |radio2.be                 |914|901|804
+|Radio 2 WV               |radio2.be                 |915|917|805
+|Klara Continuo           |klaracontinuo.be          |916|905|810
 |StuBru Tijdloze          |stubrutijdloze.be         |918|N/A|812
 |StuBru #ikluisterbelgisch|stubruikluisterbelgisch.be|919|N/A|N/A
-|MNM Hits                 |mnmhits.be                |920|906|808
-|MNM UrbaNice             |mnmurbanice.be            |921|N/A|N/A
-|MNM Back to the 90s & 00s|mnmbacktothe90s00s.be     |922|N/A|N/A
-|VRTNWS                   |vrtnws.be                 |923|907|811
-|Ketnet Hits              |ketnethits.be             |924|N/A|N/A
-|VRT Events               |vrtevents.be              |925|N/A|N/A
-|Qmusic                   | qmusic.be                |920|910|820
+|MNM Hits                 |mnmhits.be                |921|906|808
+|MNM UrbaNice             |mnmurbanice.be            |922|N/A|N/A
+|MNM Back to the 90s & 00s|mnmbacktothe90s00s.be     |923|N/A|N/A
+|VRTNWS                   |vrtnws.be                 |925|907|811
+|Ketnet Hits              |ketnethits.be             |927|N/A|N/A
+|VRT Events               |vrtevents.be              |929|N/A|N/A
+|Qmusic                   |qmusic.be                 |930|910|820
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
