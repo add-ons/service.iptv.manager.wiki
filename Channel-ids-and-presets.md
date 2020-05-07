@@ -35,7 +35,7 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 | Klara        | klara.be    | 903 | 904 | 809
 | StuBru       | stubru.be   | 904 | 903 | 806
 | MNM          | mnm.be      | 905 | 902 | 807
-| Qmusic       | qmusic.be   |   ? | 910 | 820
+| Qmusic       | qmusic.be   | 920 | 910 | 820
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
