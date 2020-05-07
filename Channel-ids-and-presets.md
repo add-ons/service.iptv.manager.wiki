@@ -9,33 +9,44 @@ Users can then contribute these channel preset lists with this project.
 The below list is a convention that both IPTV Manager as well as add-ons and EPG providers can use to align much better.
  
 ### Flanders (nl_BE)
-| Channel      | Id          |Pref |Telenet|Belgacom
-|--------------|-------------|----:|------:|----------:
-| Eén          | een.be      |   1 |   2 |   1
-| Canvas       | canvas.be   |   2 |   4 |   2
-| vtm          | vtm.be      |   3 |   1 |   3
-| Vier         | vier.be     |   4 |   3 |   4
-| Vijf         | vijf.be     |   5 |   6 |   5
-| Zes          | zes.be      |   6 |  14 |  16
-| Q2           | q2.be       |   7 |   5 |   6
-| CAZ          | caz.be      |   8 |   9 |   8
-| CAZ2         | caz2.be     |   9 |   ? |  18
-| Vitaya       | vitaya.be   |  10 |   7 |   7
-| Ketnet Jr    | ketnetjr.be |  11 | N/A | N/A
-| Ketnet       | ketnet.be   |  12 |  12 |  12
-| VTM Kids     | vtmkids.be  |  13 |  34 |  33
-| BVN          | bvn.be      |   ? | N/A | N/A
-| XITE         | xite.be     |   ? |  44 | N/A
-| Radio 1      | radio1.be   | 901 | 900 | 800
-| Radio 2 A    | radio2.be   | 902 | 914 | 801
-| Radio 2 L    | radio2.be   | 902 | 915 | 802
-| Radio 2 OV   | radio2.be   | 902 | 916 | 803
-| Radio 2 VB   | radio2.be   | 902 | 901 | 804
-| Radio 2 WV   | radio2.be   | 902 | 917 | 805
-| Klara        | klara.be    | 903 | 904 | 809
-| StuBru       | stubru.be   | 904 | 903 | 806
-| MNM          | mnm.be      | 905 | 902 | 807
-| Qmusic       | qmusic.be   | 920 | 910 | 820
+|Channel                  |EPG                       |Pref |Telenet|Belgacom
+|-------------------------|--------------------------|--:|--:|----------:
+|Eén                      |een.be                    |  1|  2|  1
+|Canvas                   |canvas.be                 |  2|  4|  2
+|vtm                      |vtm.be                    |  3|  1|  3
+|Vier                     |vier.be                   |  4|  3|  4
+|Vijf                     |vijf.be                   |  5|  6|  5
+|Zes                      |zes.be                    |  6| 14| 16
+|Q2                       |q2.be                     |  7|  5|  6
+|CAZ                      |caz.be                    |  8|  9|  8
+|CAZ2                     |caz2.be                   |  9|  ?| 18
+|Vitaya                   |vitaya.be                 | 10|  7|  7
+|Ketnet Jr                |ketnetjr.be               | 11|N/A|N/A
+|Ketnet                   |ketnet.be                 | 12| 12| 12
+|VTM Kids                 |vtmkids.be                | 13| 34| 33
+|BVN                      |bvn.be                    |  ?|N/A|N/A
+|XITE                     |xite.be                   |  ?| 44|N/A
+|Radio 1                  |radio1.be                 |901|900|800
+|Radio 2 VB               |radio2.be                 |902|901|804
+|Klara                    |klara.be                  |903|904|809
+|StuBru                   |stubru.be                 |904|903|806
+|MNM                      |mnm.be                    |905|902|807
+|Radio 1 Classics         |radio1classics.be         |911|N/A|N/A
+|Radio 2 A                |radio2.be                 |912|914|801
+|Radio 2 L                |radio2.be                 |913|915|802
+|Radio 2 OV               |radio2.be                 |914|916|803
+|Radio 2 VB               |radio2.be                 |915|901|804
+|Radio 2 WV               |radio2.be                 |916|917|805
+|Klara Continuo           |klaracontinuo.be          |917|905|810
+|StuBru Tijdloze          |stubrutijdloze.be         |918|N/A|812
+|StuBru #ikluisterbelgisch|stubruikluisterbelgisch.be|919|N/A|N/A
+|MNM Hits                 |mnmhits.be                |920|906|808
+|MNM UrbaNice             |mnmurbanice.be            |921|N/A|N/A
+|MNM Back to the 90s & 00s|mnmbacktothe90s00s.be     |922|N/A|N/A
+|VRTNWS                   |vrtnws.be                 |923|907|811
+|Ketnet Hits              |ketnethits.be             |924|N/A|N/A
+|VRT Events               |vrtevents.be              |925|N/A|N/A
+|Qmusic                   | qmusic.be                |920|910|820
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
