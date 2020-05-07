@@ -9,7 +9,7 @@ Users can then contribute these channel preset lists with this project.
 The below list is a convention that both IPTV Manager as well as add-ons and EPG providers can use to align much better.
  
 ### Flanders (nl_BE)
-|Channel                  |EPG                       |Pref |Telenet|Belgacom
+|Channel                  |EPG                       |Pref |Telenet|Proximus
 |-------------------------|--------------------------|--:|--:|----------:
 |Eén                      |een.be                    |  1|  2|  1
 |Canvas                   |canvas.be                 |  2|  4|  2
