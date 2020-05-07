@@ -6,7 +6,7 @@ As a user you can have an impact by providing feedback, testing releases and hel
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [RegioTV](https://github.com/add-ons/plugin.video.regiotv) -- @dagwieers
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) -- @dagwieers
-- [VRT Radio](https://github.com/add-ons/plugin.video.vrt.radio) -- @dagwieers
+- [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) -- @dagwieers
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- @michaelarnauts
 
 ## Potential future users
