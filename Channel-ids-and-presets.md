@@ -39,5 +39,5 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
-- [Telenet Brussel](https://www2.telenet.be/content/dam/www-telenet-be/TB/Producten/Televisie/downloads/Zenderkaarten/Vlaanderen_2017_v02.pdf) *-- 2017*
+- [Telenet Vlaanderen](https://www2.telenet.be/content/dam/www-telenet-be/TB/Producten/Televisie/downloads/Zenderkaarten/Vlaanderen_2017_v02.pdf) *-- 2017*
 - [Proximus](https://www.proximus.be/dam/jcr:810fbecd-d01e-4c11-836e-73cdae9ef3ca/cdn/sites/support/en/pdf/tv-channels-flanders-nl~2020-04-02-16-06-07~cache.pdf) *-- 2020*
