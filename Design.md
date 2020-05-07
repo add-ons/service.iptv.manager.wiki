@@ -21,6 +21,8 @@ This is the cleanest option. The add-on advertises that it (optionally) requires
 > **NOTE:** However at the moment there is no Kodi interface to check for add-on requirements, which means we have to read *addon.xml* files from add-ons which is **in violation of kodidev rules** for inclusion in the official Kodi repository.
 
 ### Advertise from settings.xml
+*This is now implemented.*
+
 Another option is to advertise support through the settings.xml as hidden settings. A standard could state:
 - **iptv.enabled** *-- When this exists, IPTV Manager is supported by the add-on*
 - **iptv.channels_uri** *-- The add-on advertises the URL to request for channels*
@@ -52,6 +54,8 @@ The upside here is that for simple add-ons the add-on could expose other informa
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
 
 ### RunScript
+*This is now implemented.*
+
 One option is to call an add-on by an exposed script.
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
@@ -95,6 +99,8 @@ There is no data limit and service can communicate the location via another mech
 
 
 ### Socket-based communication
+*This is now implemented.*
+
 One way to avoid writing to disk and keep information in memory is by using sockets for communication. The service calls the add-on to request information and requests to get this information delivered to a specific (random) port. The add-on connects to the socket and dumps the requested information (channel listings and EPG).
 
 Doing socket communication in add-ons is not very complicated, but definitely something different than what add-on developers are probably used to.
@@ -103,6 +109,8 @@ Doing socket communication in add-ons is not very complicated, but definitely so
 
 
 ### HTTP-based communication
+*This is what we would like to support in the future.*
+
 Another option is that the IPTV Manager starts an HTTP-webserver in order for add-ons to communicate data back.
 
 There is no data limit and the service can communicate the location via another mechanism. The only concern we have that it complicates the service with another mechanism that should not be necessary for inter-addon communication.
@@ -115,20 +123,22 @@ For add-ons this offers very simple integration (basically an HTTP POST request 
 ## Possible solutions for inter-addon communication
 
 ### Communication from service to add-on
-- RunPlugin *-- preferred*
+- RunPlugin *-- implemented*
 - RunScript
 
 ### Communication back from add-on to service
 - File-based
-- Socket-based *-- preferred*
-- HTTP-based
+- Socket-based *-- implemented*
+- HTTP-based *-- wanted*
 
 ## Data formats
 
 ### Channels
 This information that needs to be exchanged is pretty limited.
 
-#### JSON (custom) *-- preferred*
+#### JSON (custom)
+*This is now implemented.*
+
 - Convenient for add-ons to integrate in Python
 - Extensible
 
@@ -140,7 +150,9 @@ This information that needs to be exchanged is pretty limited.
 - Requires parsing in IPTV Manager
 
 ### EPG
-#### JSONTV (new standard) *-- preferred*
+#### JSONTV (new standard)
+*This is now implemented.*
+
 - Convenient for add-ons to integrate in Python
 - Extensible
 
