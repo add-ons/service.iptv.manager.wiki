@@ -26,6 +26,17 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 |VTM Kids                 |vtmkids.be                | 13| 34| 33
 |BVN                      |bvn.be                    |  ?|N/A|N/A
 |XITE                     |xite.be                   |  ?| 44|N/A
+|ATV (Antwerpen)          |atv.be                    |201|  8|177
+|AVS (Gent)               |avs.be                    |202|  8|178
+|BRUZZ (Brussel)          |bruzz.be                  |203|  8|N/A
+|Focus TV (WVL)           |focustv.be                |204|  8|179
+|RingTV (Vlaamse rand)    |ringtv.be                 |205|  8|180
+|ROB-tv (Oost-Brabant)    |robtv.be                  |206|  8|181
+|RTV (Kempen)             |rtv.be                    |207|  8|182
+|RTV (Mechelen)           |rtv.be                    |208|  8|183
+|TVL (Limburg)            |tvl.be                    |208|  8|184
+|TV Oost (OVL)            |tvoost.be                 |209|  8|185
+|WTV (WVL)                |wtv.be                    |210|  8|186
 |Sporza                   |sporza.be                 |801|N/A|N/A
 |VRTNWS                   |vrtnws.be                 |802|N/A|N/A
 |VRT Events 1             |vrtevents1.be             |851|N/A|N/A
