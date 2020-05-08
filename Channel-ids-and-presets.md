@@ -7,6 +7,8 @@ Users can then contribute these channel preset lists with this project.
 
 ## Conventions
 The below list is a convention that both IPTV Manager as well as add-ons and EPG providers can use to align much better.
+
+Over time we would like to see the presets end up in a channel preset profile per region.
  
 ### Flanders (nl_BE)
 |Channel                      |EPG                       |Pref |Telenet|Proximus
