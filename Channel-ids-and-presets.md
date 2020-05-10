@@ -11,59 +11,60 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 Over time we would like to see the presets end up in a channel preset profile per region.
  
 ### Flanders (nl_BE)
-|Channel                      |EPG                       |Pref |Telenet|Proximus
-|-----------------------------|--------------------------|--:|--:|----------:
-|Eén                          |een.be                    |  1|  2|  1
-|Canvas                       |canvas.be                 |  2|  4|  2
-|vtm                          |vtm.be                    |  3|  1|  3
-|Vier                         |vier.be                   |  4|  3|  4
-|Vijf                         |vijf.be                   |  5|  6|  5
-|Zes                          |zes.be                    |  6| 14| 16
-|Q2                           |q2.be                     |  7|  5|  6
-|CAZ                          |caz.be                    |  8|  9|  8
-|CAZ2                         |caz2.be                   |  9|  ?| 18
-|Vitaya                       |vitaya.be                 | 10|  7|  7
-|Ketnet Jr                    |ketnetjr.be               | 11|N/A|N/A
-|Ketnet                       |ketnet.be                 | 12| 12| 12
-|VTM Kids                     |vtmkids.be                | 13| 34| 33
-|BVN                          |bvn.be                    |  ?|N/A|N/A
-|XITE                         |xite.be                   |  ?| 44|N/A
-|ATV (Antwerpen)              |atv.be                    |201|  8|177
-|AVS (Gent)                   |avs.be                    |202|  8|178
-|BRUZZ (Brussel)              |bruzz.be                  |203|  8|N/A
-|Focus TV (WVL)               |focustv.be                |204|  8|179
-|RingTV (Vlaamse rand)        |ringtv.be                 |205|  8|180
-|ROB-tv (Oost-Brabant)        |robtv.be                  |206|  8|181
-|RTV (Kempen)                 |rtv.be                    |207|  8|182
-|RTV (Mechelen)               |rtv.be                    |208|  8|183
-|TVL (Limburg)                |tvl.be                    |208|  8|184
-|TV Oost (OVL)                |tvoost.be                 |209|  8|185
-|WTV (WVL)                    |wtv.be                    |210|  8|186
-|Sporza                       |sporza.be                 |801|N/A|N/A
-|VRTNWS                       |vrtnws.be                 |802|N/A|N/A
-|VRT Events 1                 |vrtevents1.be             |851|N/A|N/A
-|VRT Events 2                 |vrtevents2.be             |852|N/A|N/A
-|VRT Events 3                 |vrtevents3.be             |853|N/A|N/A
-|Radio 1                      |radio1.be                 |901|900|800
-|Radio 2 VLB                  |radio2vlb.be              |902|901|804
-|Klara                        |klara.be                  |903|904|809
-|StuBru                       |stubru.be                 |904|903|806
-|MNM                          |mnm.be                    |905|902|807
-|Radio 1 Classics             |radio1classics.be         |908|N/A|N/A
-|Radio 2 ANT                  |radio2ant.be              |911|914|801
-|Radio 2 LIM                  |radio2lim.be              |912|915|802
-|Radio 2 OVL                  |radio2ovl.be              |913|916|803
-|Radio 2 WVL                  |radio2wvl.be              |914|917|805
-|Klara Continuo               |klaracontinuo.be          |916|905|810
-|StuBru Tijdloze              |stubrutijdloze.be         |918|N/A|812
-|StuBru #ikluisterbelgisch    |stubruikluisterbelgisch.be|919|N/A|N/A
-|MNM Hits                     |mnmhits.be                |921|906|808
-|MNM UrbaNice                 |mnmurbanice.be            |922|N/A|N/A
-|MNM Back to the 90s & nillies|mnmbacktothe90snillies.be |923|N/A|N/A
-|VRTNWS                       |vrtnws.be                 |925|907|811
-|Ketnet Hits                  |ketnethits.be             |927|N/A|N/A
-|VRT Events                   |vrtevents.be              |929|N/A|N/A
-|Qmusic                       |qmusic.be                 |930|910|820
+|Channel                      |EPG                       |Network  |IPTV Manager|Telenet|Proximus
+|-----------------------------|--------------------------|---------|-----------:|------:|-------:
+|Eén                          |een.be                    |VRT      |           1|      2|       1
+|Canvas                       |canvas.be                 |VRT      |           2|      4|       2
+|vtm                          |vtm.be                    |DPG Media|           3|      1|       3
+|Vier                         |vier.be                   |SBS BE   |           4|      3|       4
+|Vijf                         |vijf.be                   |SBS BE   |           5|      6|       5
+|Zes                          |zes.be                    |SBS BE   |           6|     14|      16
+|Q2                           |q2.be                     |DPG Media|           7|      5|       6
+|CAZ                          |caz.be                    |DPG Media|           8|      9|       8
+|CAZ2                         |caz2.be                   |DPG Media|           9|      ?|      18
+|Vitaya                       |vitaya.be                 |DPG Media|          10|      7|       7
+|Ketnet Jr                    |ketnetjr.be               |VRT      |          11|    N/A|     N/A
+|Ketnet                       |ketnet.be                 |VRT      |          12|     12|      12
+|VTM Kids                     |vtmkids.be                |DPG Media|          13|     34|      33
+|BVN                          |bvn.be                    |         |           ?|    N/A|     N/A
+|XITE                         |xite.be                   |         |           ?|     44|     N/A
+|ATV (Antwerpen)              |atv.be                    |         |         201|      8|     177
+|AVS (Gent)                   |avs.be                    |         |         202|      8|     178
+|BRUZZ (Brussel)              |bruzz.be                  |         |         203|      8|     N/A
+|Focus TV (WVL)               |focustv.be                |         |         204|      8|     179
+|RingTV (Vlaamse rand)        |ringtv.be                 |         |         205|      8|     180
+|ROB-tv (Oost-Brabant)        |robtv.be                  |         |         206|      8|     181
+|RTV (Kempen)                 |rtv.be                    |         |         207|      8|     182
+|RTV (Mechelen)               |rtv.be                    |         |         208|      8|     183
+|TVL (Limburg)                |tvl.be                    |         |         208|      8|     184
+|TV Oost (OVL)                |tvoost.be                 |         |         209|      8|     185
+|WTV (WVL)                    |wtv.be                    |         |         210|      8|     186
+|Sporza                       |sporza.be                 |VRT      |         801|    N/A|     N/A
+|VRTNWS                       |vrtnws.be                 |VRT      |         802|    N/A|     N/A
+|VTM Nieuws                   |vtmnieuws.be              |DPG Media|         803|      ?|       ?
+|VRT Events 1                 |vrtevents1.be             |VRT      |         851|    N/A|     N/A
+|VRT Events 2                 |vrtevents2.be             |VRT      |         852|    N/A|     N/A
+|VRT Events 3                 |vrtevents3.be             |VRT      |         853|    N/A|     N/A
+|Radio 1                      |radio1.be                 |VRT      |         901|    900|     800
+|Radio 2 VLB                  |radio2vlb.be              |VRT      |         902|    901|     804
+|Klara                        |klara.be                  |VRT      |         903|    904|     809
+|StuBru                       |stubru.be                 |VRT      |         904|    903|     806
+|MNM                          |mnm.be                    |VRT      |         905|    902|     807
+|Radio 1 Classics             |radio1classics.be         |VRT      |         908|    N/A|     N/A
+|Radio 2 ANT                  |radio2ant.be              |VRT      |         911|    914|     801
+|Radio 2 LIM                  |radio2lim.be              |VRT      |         912|    915|     802
+|Radio 2 OVL                  |radio2ovl.be              |VRT      |         913|    916|     803
+|Radio 2 WVL                  |radio2wvl.be              |VRT      |         914|    917|     805
+|Klara Continuo               |klaracontinuo.be          |VRT      |         916|    905|     810
+|StuBru Tijdloze              |stubrutijdloze.be         |VRT      |         918|    N/A|     812
+|StuBru #ikluisterbelgisch    |stubruikluisterbelgisch.be|VRT      |         919|    N/A|     N/A
+|MNM Hits                     |mnmhits.be                |VRT      |         921|    906|     808
+|MNM UrbaNice                 |mnmurbanice.be            |VRT      |         922|    N/A|     N/A
+|MNM Back to the 90s & nillies|mnmbacktothe90snillies.be |VRT      |         923|    N/A|     N/A
+|VRTNWS                       |vrtnws.be                 |VRT      |         925|    907|     811
+|Ketnet Hits                  |ketnethits.be             |VRT      |         927|    N/A|     N/A
+|VRT Events                   |vrtevents.be              |VRT      |         929|    N/A|     N/A
+|Qmusic                       |qmusic.be                 |DPG Media|         930|    910|     820
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
