@@ -21,7 +21,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |ZES                          |zes.be                    |SBS BE   |           6|     14|      16
 |Q2                           |q2.be                     |DPG Media|           7|      5|       6
 |CAZ                          |caz.be                    |DPG Media|           8|      9|       8
-|CAZ 2                        |caz2.be                   |DPG Media|           9|      ?|      18
+|CAZ 2                        |caz2.be                   |DPG Media|           9|     23|      18
 |Vitaya                       |vitaya.be                 |DPG Media|          10|      7|       7
 |Ketnet Jr                    |ketnetjr.be               |VRT      |          11|    N/A|     N/A
 |Ketnet                       |ketnet.be                 |VRT      |          12|     12|      12
