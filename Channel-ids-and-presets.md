@@ -13,15 +13,15 @@ Over time we would like to see the presets end up in a channel preset profile pe
 ### Flanders (nl_BE)
 |Channel                      |EPG                       |Network  |IPTV Manager|Telenet|Proximus
 |-----------------------------|--------------------------|---------|-----------:|------:|-------:
-|Eén                          |een.be                    |VRT      |           1|      2|       1
+|één                          |een.be                    |VRT      |           1|      2|       1
 |Canvas                       |canvas.be                 |VRT      |           2|      4|       2
-|vtm                          |vtm.be                    |DPG Media|           3|      1|       3
-|Vier                         |vier.be                   |SBS BE   |           4|      3|       4
-|Vijf                         |vijf.be                   |SBS BE   |           5|      6|       5
-|Zes                          |zes.be                    |SBS BE   |           6|     14|      16
+|VTM                          |vtm.be                    |DPG Media|           3|      1|       3
+|VIER                         |vier.be                   |SBS BE   |           4|      3|       4
+|VIJF                         |vijf.be                   |SBS BE   |           5|      6|       5
+|ZES                          |zes.be                    |SBS BE   |           6|     14|      16
 |Q2                           |q2.be                     |DPG Media|           7|      5|       6
 |CAZ                          |caz.be                    |DPG Media|           8|      9|       8
-|CAZ2                         |caz2.be                   |DPG Media|           9|      ?|      18
+|CAZ 2                        |caz2.be                   |DPG Media|           9|      ?|      18
 |Vitaya                       |vitaya.be                 |DPG Media|          10|      7|       7
 |Ketnet Jr                    |ketnetjr.be               |VRT      |          11|    N/A|     N/A
 |Ketnet                       |ketnet.be                 |VRT      |          12|     12|      12
