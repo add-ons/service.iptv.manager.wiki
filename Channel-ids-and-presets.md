@@ -56,7 +56,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |Radio 2 OVL                  |radio2ovl.be              |VRT      |         913|    916|     803
 |Radio 2 WVL                  |radio2wvl.be              |VRT      |         914|    917|     805
 |Klara Continuo               |klaracontinuo.be          |VRT      |         916|    905|     810
-|StuBru Tijdloze              |stubrutijdloze.be         |VRT      |         918|    N/A|     812
+|StuBru Tijdloze              |stubrutijdloze.be         |VRT      |         918|    909|     812
 |StuBru #ikluisterbelgisch    |stubruikluisterbelgisch.be|VRT      |         919|    N/A|     N/A
 |MNM Hits                     |mnmhits.be                |VRT      |         921|    906|     808
 |MNM UrbaNice                 |mnmurbanice.be            |VRT      |         922|    N/A|     N/A
@@ -67,6 +67,5 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |Qmusic                       |qmusic.be                 |DPG Media|         930|    910|     820
 
 Problem is that the known cable providers have different (sometimes useless- conventions.
-- [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/Corporate/referentieaanbod/Zenderkaart.pdf) *-- verouderd*
-- [Telenet Vlaanderen](https://www2.telenet.be/content/dam/www-telenet-be/TB/Producten/Televisie/downloads/Zenderkaarten/Vlaanderen_2017_v02.pdf) *-- 2017*
+- [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/downloads/TEL-TVBox-VLNL-D20-200dpi-v2.pdf) *-- 2020*
 - [Proximus](https://www.proximus.be/dam/jcr:810fbecd-d01e-4c11-836e-73cdae9ef3ca/cdn/sites/support/en/pdf/tv-channels-flanders-nl~2020-04-02-16-06-07~cache.pdf) *-- 2020*
