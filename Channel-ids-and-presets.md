@@ -20,9 +20,9 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |    5 | VIJF                  | vijf.be       | SBS BE    |       6 |        5 |
 |    6 | ZES                   | zes.be        | SBS BE    |      14 |       16 |
 |    7 | Vitaya                | vitaya.be     | DPG Media |       7 |        7 |
-|    8 | CAZ                   | caz.be        | DPG Media |       9 |        8 |
-|    9 | CAZ 2                 | caz2.be       | DPG Media |      23 |       18 |
-|   10 | Q2                    | q2.be         | DPG Media |       5 |        6 |
+|    8 | Q2                    | q2.be         | DPG Media |       5 |        6 |
+|    9 | CAZ                   | caz.be        | DPG Media |       9 |        8 |
+|   10 | CAZ 2                 | caz2.be       | DPG Media |      23 |       18 |
 |   11 | Ketnet Jr             | ketnetjr.be   | VRT       |     N/A |      N/A |
 |   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |
 |   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |
