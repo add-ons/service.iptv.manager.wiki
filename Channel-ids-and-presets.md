@@ -46,7 +46,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |  851 | VRT Events 1          | vrtevents1.be | VRT       |     N/A |      N/A |
 |  852 | VRT Events 2          | vrtevents2.be | VRT       |     N/A |      N/A |
 |  853 | VRT Events 3          | vrtevents3.be | VRT       |     N/A |      N/A |
-|      |  |  |  |  |  |
+|    . |  |  |  |  |  |
 |  901 | Radio 1                       | radio1.be                  | VRT       |     900 |      800 |
 |  902 | Radio 2 VLB                   | radio2vlb.be               | VRT       |     901 |      804 |
 |  903 | Klara                         | klara.be                   | VRT       |     904 |      809 |
