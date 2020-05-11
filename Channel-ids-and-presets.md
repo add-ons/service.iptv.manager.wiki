@@ -27,7 +27,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |
 |   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |
 |    ? | BVN                   | bvn.be        |           |     N/A |      N/A |
-|   20 | Q-music               | qmusic.be     | DPG Media |      39 |      820 |
+|   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |
 |   21 | XITE                  | xite.be       |           |      44 |      N/A |
 |  201 | ATV (Antwerpen)       | atv.be        | Mediahuis |       8 |      177 |
 |  202 | AVS (Gent)            | avs.be        |           |       8 |      178 |
