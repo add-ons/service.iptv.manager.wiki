@@ -9,5 +9,8 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) -- @dagwieers
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) -- @michaelarnauts
 
-## Potential future users
+## Potentially every VOD add-on that offers live channels
 Every add-on offering Live TV or Live Radio playback could offer these streams in the Kodi TV and Radio sections through PVR IPTV Simple, both a listing among other (favorite) channels, as well as with full EPG information if this is made available.
+
+## IPTV Simple
+We make heavy use of the functionality of [IPTV Simple](https://github.com/kodi-pvr/pvr.iptvsimple) PVR add-on in Kodi.
