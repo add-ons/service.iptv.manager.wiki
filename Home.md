@@ -15,27 +15,19 @@ doesn't require a backend like TVHeadend since it handles all the streams inside
 > can be included in the Kodi Add-on Repository, so we need to find a way that works best.
 
 ## Features
-* Integrates Live TV Channels with EPG data in Kodi from supported IPTV Add-ons
-
-## Supported Add-ons
-* [VTM GO (plugin.video.vtm.go)](https://github.com/add-ons/plugin.video.vtm.go/)
-* [VRT NU (plugin.video.vrt.nu)](https://github.com/add-ons/plugin.video.vrt.nu/)
-* [VRT Radio (plugin.audio.vrt.radio)](https://github.com/add-ons/plugin.audio.vrt.radio/)
-* [Regio TV (plugin.video.regiotv)](https://github.com/add-ons/plugin.video.regiotv/)
-
-Is your Add-on not listed above? Feel free to open a Pull Request to add it or let us know!
+* Integrates Live Radio and TV Channels with EPG data in Kodi from supported IPTV Add-ons
 
 ## Screenshots
 <table>
   <tr>
-    <td><img src="resources/screenshot01.jpg" width=270></td>
-    <td><img src="resources/screenshot02.jpg" width=270></td>
-    <td><img src="resources/screenshot03.jpg" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot01.jpg?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot02.jpg?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot03.jpg?raw=true" width=270></td>
   </tr>
   <tr>
-    <td><img src="resources/screenshot04.png" width=270></td>
-    <td><img src="resources/screenshot05.png" width=270></td>
-    <td><img src="resources/screenshot06.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot04.jpg?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot05.jpg?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot06.jpg?raw=true" width=270></td>
   </tr>
 </table>
 
