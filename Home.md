@@ -25,9 +25,9 @@ doesn't require a backend like TVHeadend since it handles all the streams inside
     <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot03.jpg?raw=true" width=270></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot04.jpg?raw=true" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot05.jpg?raw=true" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot06.jpg?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot04.png?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot05.png?raw=true" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/blob/master/resources/screenshot06.png?raw=true" width=270></td>
   </tr>
 </table>
 
