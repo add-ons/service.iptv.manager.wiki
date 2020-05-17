@@ -6,7 +6,7 @@ For this we decided that add-ons
 - decide for themselves how they will get called by IPTV Manager
 - map the information they already have to a simple straightforward JSON structure ([[JSON-M3U format]] for channel listings and [[JSONTV format]] for EPG data)
 
-## Advertise support
+## Advertise support to IPTV Manager
 Add-ons can advertise they support IPTV Manager by simply adding the following values to their add-on's settings.xml:
 
 |Setting          |Required|Description              |Example
@@ -15,7 +15,10 @@ Add-ons can advertise they support IPTV Manager by simply adding the following v
 |iptv.channels_uri| yes    |Endpoint for Channel data|plugin://plugin.video.example/iptv/channels
 |iptv.epg_uri     | no     |Endpoint for EPG data    |plugin://plugin.video.example/iptv/epg
 
-When IPTV Manager detects that your add-on has `iptv.enabled` it will query for channel and EPG information to integrate with PVR IPTV Simple. And your add-on replies to this request by opening a socket to the provided port and dumping the requested JSON structured information.
+## Sending channel and EPG data to IPTV Manager
+When IPTV Manager detects that your add-on has `iptv.enabled` set to `true` it will query for channel and EPG information to integrate with PVR IPTV Simple. Using the above example, IPTV Manager will call `plugin://plugin.video.example/iptv/channels?port=XYZ` and `plugin://plugin.video.example/iptv/epg?port=XYZ`
+
+And your add-on replies to these requests by opening a socket to the provided port and dumping the requested JSON-structured information. IPTV Manager will integrate this information in the M3U and XMLTV files used by the IPTV Simple PVR add-on.
 
 It is as simple as that.
 
