@@ -7,6 +7,8 @@ For this we decided that add-ons
 - map the information they already have using simple JSON formats
 - can integrate with little effort and clean, simple code (see example below)
 
+> **NOTE:** If you like to understand why we decided to design IPTV Manager the way it works now, please read the [[Design]] wiki page for the decisions and rationale.
+
 ## Advertise support to IPTV Manager
 Add-ons can advertise they support IPTV Manager by simply adding the following values to their add-on's settings.xml:
 
