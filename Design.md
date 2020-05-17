@@ -1,3 +1,5 @@
+This design document describes the different requirements and implementations decisions, and explains why specific choices were made over other choices. If you are looking for information on how to integrate your add-on with IPTV Manager, look at the [[Integration]] wiki page.
+
 ## Requirements
 The IPTV Manager design is based on the following requirements:
 
