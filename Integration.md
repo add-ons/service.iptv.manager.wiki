@@ -55,9 +55,9 @@ Or you could integrate IPTV Manager optionally, and give the user the option to 
 
 This would result in the following *Integration* settings category:
 - **Integration**
-  - *Install IPTV Manager add-on*
-  - *Enable IPTV Manager integration*
-  - *IPTV Manager settings…*
+  - Install IPTV Manager add-on *(when not installed)*
+  - Enable IPTV Manager integration *(when installed)*
+  - IPTV Manager settings… *(when enabled)*
 
 ### Add an IPTV Manager class for sending data over a socket
 Next you need to add some code to map internal channel and EPG data, and send it over a socket. We do this below in an IPTV Manager class:
