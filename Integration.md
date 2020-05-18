@@ -112,7 +112,7 @@ class IPTVManager:
         return dict(version=1, epg=epg_data)
 ```
 
-And finally you need to link the incoming request to the routing that sends the data structures over a socket (here we use the popular **routing** module):
+And finally you need to link the incoming requests to the respective routine that sends the data structure over a socket (here we use the popular **routing** module for this):
 ```python
 import routing
 plugin = routing.Plugin()
