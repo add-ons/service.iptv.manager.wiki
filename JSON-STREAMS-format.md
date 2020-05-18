@@ -1,4 +1,4 @@
-The JSON-M3U format (aka. json streams) is an alternative format for the M3U8 format (as used by Kodi's PVR [IPTV Simple add-on](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)) to list TV and Radio channels with all required metadata in JSON format.
+The JSON-STREAMS format (fka. JSON-M3U) is an alternative format for the M3U8 format (as used by Kodi's PVR [IPTV Simple add-on](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)) to list TV and Radio channels with all required metadata in JSON format.
 
 *This is a draft for version 1 of the standard.*
 
@@ -32,8 +32,8 @@ plugin://plugin.video.vrt.nu/play/id/vualto_een_geo
 http://icecast.vrtcdn.be/radio1_classics_high.mp3
 ```
 
-## New JSON-M3U standard
-The JSON-M3U v1 format maps the above information in its own JSON-format.
+## New JSON-STREAMS standard
+The JSON-STREAMS v1 format maps the above information in its own JSON-format.
 
 The JSON structure for the playlist is a list of dictionaries, with each dictionary consisting of the following information:
 
@@ -50,7 +50,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 | **radio**   | Optional  | Is this a Radio channel? Defaults to `false`<br>*→ maps to radio*
 
 ### Example
-A typical JSON-M3U file would look like this:
+A typical JSON-STREAMS file would look like this:
 ```json
 {
   "version": 1,
@@ -95,9 +95,9 @@ The `logo` value could be:
 
 
 ## Kodi IPTV Manager
-This standard was designed to be used by Kodi's IPTV Manager but strives to become a more complete alternative for the existing M3U format. Therefore this can be extended to new functionality when this is needed.
+This standard was designed to be used by Kodi's IPTV Manager, but could be extended to new functionality when this is needed.
 
-Kodi's IPTV Manager uses the JSON M3U format for listing TV and Radio channels (IP TV streams) only. For that reason it  only supports the following keys for each stream:
+Kodi's IPTV Manager uses the JSON-STREAMS format for listing TV and Radio channels (IP TV streams) only. For that reason it  only supports the following keys for each stream:
 - **name** (mandatory)
 - **stream** (mandatory)
 - **id** *(needed when EPG data is available)*
