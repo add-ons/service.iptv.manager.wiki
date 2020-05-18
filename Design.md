@@ -146,7 +146,7 @@ This information that needs to be exchanged is pretty limited.
 - Convenient for add-ons to integrate in Python
 - Extensible
 
-> **NOTE:** More information on the new JSON M3U standard is available from [[JSON M3U format (streams)]].
+> **NOTE:** More information on the new JSON-STREAMS standard is available from [[JSON-STREAMS format]].
 
 #### M3U
 - Known standard
@@ -154,13 +154,13 @@ This information that needs to be exchanged is pretty limited.
 - Requires parsing in IPTV Manager
 
 ### EPG
-#### JSONTV (new standard)
+#### JSON-EPG (new standard)
 *This is now implemented.*
 
 - Convenient for add-ons to integrate in Python
 - Extensible
 
-> **NOTE:** More information on the new JSONTV standard is available from [[JSONTV format]].
+> **NOTE:** More information on the new JSON-EPG standard is available from [[JSON-EPG format]].
 
 #### XMLTV
 - Known standard
