@@ -1,4 +1,4 @@
-The JSONTV format is an alternative format for the XMLTV format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channel EPG data with all required metadata.
+The JSON-EPG format (fka. JSONTV format) is an alternative format for the XMLTV format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channel EPG data with all required metadata.
 
 *This is a draft for version 1 of the standard.*
 
@@ -59,8 +59,8 @@ The JSONTV format is an alternative format for the XMLTV format (as used by Kodi
 </tv>
 ```
 
-## New JSONTV standard
-The JSONTV v1 format maps the XMLTV information in its own JSON format.
+## New JSON-EPG standard
+The JSON-EPG v1 format maps the XMLTV information in its own JSON format.
 
 ### Example
 ```json
