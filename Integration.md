@@ -1,4 +1,4 @@
-IPTV Manager was design with add-on developers in mind. We wanted to make it as easy as possible to integrate your existing channels and EPG information with IPTV Manager.
+IPTV Manager was designed with add-on developers in mind. We wanted to make it as easy as possible to integrate your existing channels and EPG information with IPTV Manager.
 
 ## Design
 For this we decided that add-ons
@@ -10,7 +10,7 @@ For this we decided that add-ons
 > **NOTE:** If you like to understand why we decided to design IPTV Manager the way it works now, please read the [[Design]] wiki page for the decisions and rationale.
 
 ## Advertise support to IPTV Manager
-Add-ons can advertise they support IPTV Manager by simply adding the following values to their add-on's settings.xml:
+Add-ons can advertise supporting IPTV Manager by adding the following values to their *settings.xml*:
 
 |Setting          |Required|Description              |Example
 |-----------------|--------|-------------------------|--------------------------------------------
@@ -18,16 +18,49 @@ Add-ons can advertise they support IPTV Manager by simply adding the following v
 |iptv.channels_uri| yes    |Endpoint for Channel data|plugin://plugin.video.example/iptv/channels
 |iptv.epg_uri     | no     |Endpoint for EPG data    |plugin://plugin.video.example/iptv/epg
 
-## Sending channel and EPG data to IPTV Manager
 When IPTV Manager detects that your add-on has `iptv.enabled` set to `true` it will query for channel and EPG information to integrate with PVR IPTV Simple. Using the above example, IPTV Manager will call `plugin://plugin.video.example/iptv/channels?port=XYZ` and `plugin://plugin.video.example/iptv/epg?port=XYZ`
 
-And your add-on replies to these requests by opening a socket to the provided port and dumping the requested JSON-structured information ([[JSON-M3U format]] for channel listings and [[JSONTV format]] for EPG data). IPTV Manager will integrate this information in the M3U and XMLTV files used by the IPTV Simple PVR add-on.
+## Sending channel and EPG data to IPTV Manager
+When your add-on gets these requests it replies by opening a socket to the provided port and dumping the requested JSON-structured information ([[JSON-M3U format]] for channel listings and [[JSONTV format]] for EPG data). IPTV Manager will integrate this information in the M3U and XMLTV files that is subsequently used by the IPTV Simple PVR add-on.
 
 It is as simple as that.
 
 ## Example code
-An add-on wanting to implement IPTV Manager support can use the below example to extend.
+An add-on wanting to implement IPTV Manager support can use the below examples:
 
+### Add IPTV Manager support to your settings.xml
+You could choose to enable IPTV Manager integration by default, by adding it as a requirement in your *addon.xml* and hidden settings in your *settings.xml*:
+```xml
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+    <setting id="iptv.enabled" default="true" visible="false"/>
+    <setting id="iptv.channels_uri" default="plugin://plugin.video.vrt.nu/iptv/channels" visible="false"/>
+    <setting id="iptv.epg_uri" default="plugin://plugin.video.vrt.nu/iptv/epg" visible="false"/>
+</settings>
+```
+
+Or you could integrate IPTV Manager optionally, and give the user the option to install and enable this integration:
+```xml
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings>
+    <category label="Integration">
+        <setting label="Install IPTV Manager add-on" type="action" action="InstallAddon(service.iptv.manager)" option="close" visible="!System.HasAddon(service.iptv.manager)"/>
+        <setting label="Enable IPTV Manager integration" type="bool" id="iptv.enabled" default="true" visible="System.HasAddon(service.iptv.manager)" />
+        <setting label="IPTV Manager settings…" type="action" action="Addon.OpenSettings(service.iptv.manager)" enable="eq(-1,true)" option="close" visible="System.HasAddon(service.iptv.manager)" subsetting="true"/>
+        <setting id="iptv.channels_uri" default="plugin://plugin.video.vrt.nu/iptv/channels" visible="false"/>
+        <setting id="iptv.epg_uri" default="plugin://plugin.video.vrt.nu/iptv/epg" visible="false"/>
+    </category>
+</settings>
+```
+
+This would result in the following *Integration* settings category:
+- **Integration**
+  - *Install IPTV Manager add-on*
+  - *Enable IPTV Manager integration*
+  - *IPTV Manager settings…*
+
+### Add an IPTV Manager class for sending data over a socket
+Next you need to add some code to map internal channel and EPG data, and send it over a socket. We do this below in an IPTV Manager class:
 ```python
 # -*- coding: utf-8 -*-
 """IPTV Manager Integration module"""
@@ -79,7 +112,7 @@ class IPTVManager:
         return dict(version=1, epg=epg_data)
 ```
 
-It can be used like this in the add-on's routing part (here we use the popular **routing** module):
+And finally you need to link the incoming request to the routing that sends the data structures over a socket (here we use the popular **routing** module):
 ```python
 import routing
 plugin = routing.Plugin()
