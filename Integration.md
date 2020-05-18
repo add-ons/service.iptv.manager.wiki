@@ -21,7 +21,7 @@ Add-ons can advertise supporting IPTV Manager by adding the following values to 
 When IPTV Manager detects that your add-on has `iptv.enabled` set to `true` it will query for channel and EPG information to integrate with PVR IPTV Simple. Using the above example, IPTV Manager will call `plugin://plugin.video.example/iptv/channels?port=XYZ` and `plugin://plugin.video.example/iptv/epg?port=XYZ`
 
 ## Sending channel and EPG data to IPTV Manager
-When your add-on gets these requests it replies by opening a socket to the provided port and dumping the requested JSON-structured information ([[JSON-M3U format]] for channel listings and [[JSONTV format]] for EPG data). IPTV Manager will integrate this information in the M3U and XMLTV files that is subsequently used by the IPTV Simple PVR add-on.
+When your add-on gets these requests it replies by opening a socket to the provided port and dumping the requested JSON-structured information ([[JSON-STREAMS format]] for channel listings and [[JSON-EPG format]] for EPG data). IPTV Manager will integrate this information in the M3U and XMLTV files that is subsequently used by the IPTV Simple PVR add-on.
 
 It is as simple as that.
 
@@ -92,7 +92,7 @@ class IPTVManager:
 
     @via_socket
     def send_channels(self):
-        """Return JSON-M3U formatted information to IPTV Manager"""
+        """Return JSON-STREAMS formatted information to IPTV Manager"""
         from resources.lib.channels import CHANNELS
         channels = []
         for entry in CHANNELS:
@@ -106,7 +106,7 @@ class IPTVManager:
 
     @via_socket
     def send_epg(self):
-        """Return JSONTV formatted information to IPTV Manager"""
+        """Return JSON-EPG formatted information to IPTV Manager"""
         from resources.lib.tvguide import TVGuide
         epg_data = TVGuide().get_epg_data()
         return dict(version=1, epg=epg_data)
@@ -120,7 +120,7 @@ plugin = routing.Plugin()
 
 @plugin.route('/iptv/channels')
 def iptv_channels():
-    """Return JSON-M3U formatted data for all live channels"""
+    """Return JSON-STREAMS formatted data for all live channels"""
     from resources.lib.iptvmanager import IPTVManager
     port = int(plugin.args.get('port')[0])
     IPTVManager(port).send_channels()
@@ -128,7 +128,7 @@ def iptv_channels():
 
 @plugin.route('/iptv/epg')
 def iptv_epg():
-    """Return JSONTV formatted data for all live channel EPG data"""
+    """Return JSON-EPG formatted data for all live channel EPG data"""
     from resources.lib.iptvmanager import IPTVManager
     port = int(plugin.args.get('port')[0])
     IPTVManager(port).send_epg()
