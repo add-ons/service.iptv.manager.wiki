@@ -11,7 +11,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go)
 - [Yelo](https://github.com/add-ons/plugin.video.yelo)
 
-## Potentially every VOD add-on that offers live channels
+## Potentially every VOD add-on offering live TV/radio or EPG
 Every add-on offering Live TV or Live Radio playback could offer these streams in the Kodi TV and Radio sections through PVR IPTV Simple, both a listing among other (favorite) channels, as well as with full EPG information if this is made available.
 
 ## IPTV Simple
