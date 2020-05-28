@@ -1,6 +1,82 @@
-The JSON-STREAMS format (fka. JSON-M3U) is an alternative format for the M3U8 format (as used by Kodi's PVR [IPTV Simple add-on](https://kodi.wiki/view/Add-on:IPTV_Simple_Client)) to list TV and Radio channels with all required metadata in JSON format.
+The JSON-STREAMS format is an alternative format for the M3U8 format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channels with all required metadata in JSON format.
+
+## JSON-STREAMS format
 
 *This is a draft for version 1 of the standard.*
+
+The JSON structure for the playlist is a list of dictionaries, with each dictionary consisting of the following information.
+
+## Attributes
+
+| Attribute | Required  | Description
+|-----------|-----------|-----------------------------------------------
+| `name`    | Yes       | The display name of the channel.
+| `stream`  | Yes       | The `plugin://`-endpoint to call to play the live stream.
+| `id`      | No        | A unique id that maps to a key in the JSON-EPG.
+| `logo`    | No        | The logo for the channel.
+| `preset`  | No        | The channel's preferred number.
+| `group`   | No        | The group name. Defaults to the name of the Add-on.
+| `radio`   | No        | Defines if this is a Radio channel. Defaults to `false`
+| `vod`     | No        | The `plugin://`-endpoint to play a video on demand stream by air date.
+
+## More information
+
+* `stream`  
+  This is the endpoint that will be called when the channel should play. If no live channel is available, an appropriate error should be shown instead.  
+  Example: `plugin://plugin.video.example/play/id/vualto_een_geo`
+
+* `logo`  
+  This can be an URL to an online image, or a `special://`-URI for a logo embedded in the Add-on itself.  
+  Example: `special://home/addons/plugin.video.example/resources/logos/radio1.png`
+
+* `vod`  
+  This is the endpoint that will be called when video on demand content is requested from the EPG. The endpoint
+  should contain a `{date}` placeholder that will be filled in with the starting time of the program in the
+  `YYYY-MM-DDTHH:MM:SS` format. It's the responsibility of the Add-on to lookup the right program and start
+  playback.  
+  Example: `plugin://plugin.video.example/play/bbc1/airdate/{date}`
+
+
+### Example
+```json
+{
+  "version": 1,
+  "streams": [
+    {
+      "id": "een.be",
+      "name": "Eén",
+      "stream": "plugin://plugin.video.example/play/id/vualto_een_geo",
+      "logo": "https://example.com/logo/een.png",
+      "group": "VRT TV",
+      "radio": false,
+      "vod": "plugin://plugin.video.example/play/eenbe/airdate/{date}"
+    },
+    {
+      "id": "radio1.be",
+      "name": "Radio 1",
+      "stream": "http://icecast.vrtcdn.be/radio1-high.mp3",
+      "logo": "special://home/addons/plugin.video.example/resources/logos/radio1.png",
+      "group": "VRT Radio",
+      "radio": true
+    }
+  ]
+}
+```
+
+<!--
+
+## Kodi IPTV Manager
+This standard was designed to be used by Kodi's IPTV Manager, but could be extended to new functionality when this is needed.
+
+Kodi's IPTV Manager uses the JSON-STREAMS format for listing TV and Radio channels (IP TV streams) only. For that reason it only supports the following keys for each stream:
+- **name** (mandatory)
+- **stream** (mandatory)
+- **id** *(needed when EPG data is available)*
+- **logo** *(uses add-on logo when missing)*
+- **group** *(uses add-on name when missing)*
+- **radio** *(when the stream is a radio stream)*
+
+Currently the keys **preset** and **runtime** will be unused/ignored (**runtime** will be set to `-1` by IPTV Manager).
 
 
 ## Original M3U8 standard
@@ -32,77 +108,4 @@ plugin://plugin.video.vrt.nu/play/id/vualto_een_geo
 http://icecast.vrtcdn.be/radio1_classics_high.mp3
 ```
 
-## New JSON-STREAMS standard
-The JSON-STREAMS v1 format maps the above information in its own JSON-format.
-
-The JSON structure for the playlist is a list of dictionaries, with each dictionary consisting of the following information:
-
-| Stream key  | Needed?   | Description
-|-------------|-----------|-----------------------------------------------
-| **name**    | Mandatory | The display name<br>*→ maps to M3U8 name / tvg-name*
-| **stream**  | Mandatory | The location of the file or stream<br>*→ maps to M3U8 stream*
-| **id**      | Optional  | A unique id that maps to EPG data<br>*→ maps to tvg-id*
-| **logo**    | Optional  | The stream logo<br>*→ maps to tvg-logo*
-| **preset**  | Optional  | The (channel's) preset number<br>*→ maps to tvg-chno*
-| **runtime** | Optional  | The runtime length of the stream, defaults to `-1`<br>*→ maps to M3U8 runtime*
-| **shift**   | Optional  | The shift in hours for the EPG
-| **group**   | Optional  | The group name (typically the network or add-on name)<br>*→ maps to group-title*
-| **radio**   | Optional  | Is this a Radio channel? Defaults to `false`<br>*→ maps to radio*
-
-### Example
-A typical JSON-STREAMS file would look like this:
-```json
-{
-  "version": 1,
-  "streams": [
-    {
-      "id": "vrt-een",
-      "name": "Eén",
-      "stream": "plugin://plugin.video.vrt.nu/play/id/vualto_een_geo",
-      "logo": "https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png",
-      "group": "VRT NU",
-      "radio": false
-    },
-    {
-      "id": "vrt-radio1",
-      "name": "Radio 1",
-      "stream": "http://icecast.vrtcdn.be/radio1-high.mp3",
-      "logo": "https://images.vrt.be/height100/logos/radio1.png",
-      "group": "VRT Radio",
-      "radio": true
-    }
-  ]
-}
-```
-
-#### stream
-The `stream` value could be:
-- a local file (either absolute or relative)
-- an internet URL pointing to an actual stream
-  (e.g. `http://icecast.vrtcdn.be/radio1-high.mp3`
-- a Kodi plugin URL pointing to an add-on entry that starts playing the channel
-  (e.g. `plugin://plugin.video.vrt.nu/play/id/vualto_een_geo`)
-  **(Kodi-specific)**
-
-#### logo
-The `logo` value could be:
-- a local file (either absolute or relative)
-- an internet URL hosting the channel logo
-  (e.g. `https://images.vrt.be/height100/logo/een/een_LOGO_zwart.png`)
-- a Kodi special URL, typically shipping with an add-on
-  (e.g. `special://home/addons/plugin.video.vtm.go/resources/logos/vtm.png`)
-  **(Kodi-specific)**
-
-
-## Kodi IPTV Manager
-This standard was designed to be used by Kodi's IPTV Manager, but could be extended to new functionality when this is needed.
-
-Kodi's IPTV Manager uses the JSON-STREAMS format for listing TV and Radio channels (IP TV streams) only. For that reason it  only supports the following keys for each stream:
-- **name** (mandatory)
-- **stream** (mandatory)
-- **id** *(needed when EPG data is available)*
-- **logo** *(uses add-on logo when missing)*
-- **group** *(uses add-on name when missing)*
-- **radio** *(when the stream is a radio stream)*
-
-Currently the keys **preset** and **runtime** will be unused/ignored (**runtime** will be set to `-1` by IPTV Manager).
+-->
