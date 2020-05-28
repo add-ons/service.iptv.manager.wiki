@@ -1,4 +1,5 @@
-IPTV Manager was designed with add-on developers in mind. We wanted to make it as easy as possible to integrate your existing channels and EPG information with IPTV Manager.
+IPTV Manager was designed with add-on developers in mind. We wanted to make it as easy as possible to integrate your
+existing channels and EPG information with IPTV Manager.
 
 ## Design
 For this we decided that add-ons
@@ -7,7 +8,8 @@ For this we decided that add-ons
 - map the information they already have using simple JSON formats
 - can integrate with little effort and clean, simple code (see example below)
 
-> **NOTE:** If you like to understand why we decided to design IPTV Manager the way it works now, please read the [[Design]] wiki page for the decisions and rationale.
+> **NOTE:** If you like to understand why we decided to design IPTV Manager the way it works now, please read the
+> [[Design]] wiki page for the decisions and rationale.
 
 ## Advertise support to IPTV Manager
 Add-ons can advertise supporting IPTV Manager by adding the following values to their *settings.xml*:
@@ -18,12 +20,24 @@ Add-ons can advertise supporting IPTV Manager by adding the following values to 
 |iptv.channels_uri| yes    |Endpoint for Channel data|plugin://plugin.video.example/iptv/channels
 |iptv.epg_uri     | no     |Endpoint for EPG data    |plugin://plugin.video.example/iptv/epg
 
-When IPTV Manager detects that your add-on has `iptv.enabled` set to `true` it will query for channel and EPG information to integrate with PVR IPTV Simple. Using the above example, IPTV Manager will call `plugin://plugin.video.example/iptv/channels?port=XYZ` and `plugin://plugin.video.example/iptv/epg?port=XYZ`
+When IPTV Manager detects that your add-on has `iptv.enabled` set to `true` it will query for channel and EPG
+information to integrate with PVR IPTV Simple. Using the above example, IPTV Manager will call
+`plugin://plugin.video.example/iptv/channels?port=XYZ` and `plugin://plugin.video.example/iptv/epg?port=XYZ`
 
 ## Sending channel and EPG data to IPTV Manager
-When your add-on gets these requests it replies by opening a socket to the provided port and dumping the requested JSON-structured information ([[JSON-STREAMS format]] for channel listings and [[JSON-EPG format]] for EPG data). IPTV Manager will integrate this information in the M3U and XMLTV files that is subsequently used by the IPTV Simple PVR add-on.
+Due to limitations of Kodi, an Add-on cannot just return data on an `RunPlugin()` or `RunScript()` call,
+so it needs another way to send the data back to IPTV Manager. Therefore, IPTV Manager temporary binds to
+a free port on `localhost`, and passes this port to the configured endpoint.
 
-It is as simple as that.
+IPTV Manager will wait for a few seconds for the Add-on to call us back on the socket. If we do not get a
+connection back, we will consider the request to have failed and this indicates that something went wrong 
+in the Add-on.
+
+Since querying for EPG data could take a while, the Add-on should open the callback connection as soon
+as possible, so IPTV Manager does not timeout. Once the connection is opened, the Add-on can generate
+the EPG data and reply JSON-structured information ([[JSON-STREAMS format]] for channel listings and [[JSON-EPG format]] for EPG data) through the socket connection. IPTV Manager will wait as long as the connection is kept open.
+
+When an exception occurs, the Add-on should not send any data and simply close the socket again. IPTV Manager will see this and knows that something went wrong and can continue.
 
 ## Example code
 An add-on wanting to implement IPTV Manager support can use the below examples:
@@ -34,8 +48,8 @@ You could choose to enable IPTV Manager integration by default, by adding it as 
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <settings>
     <setting id="iptv.enabled" default="true" visible="false"/>
-    <setting id="iptv.channels_uri" default="plugin://plugin.video.vrt.nu/iptv/channels" visible="false"/>
-    <setting id="iptv.epg_uri" default="plugin://plugin.video.vrt.nu/iptv/epg" visible="false"/>
+    <setting id="iptv.channels_uri" default="plugin://plugin.video.example/iptv/channels" visible="false"/>
+    <setting id="iptv.epg_uri" default="plugin://plugin.video.example/iptv/epg" visible="false"/>
 </settings>
 ```
 
@@ -47,8 +61,8 @@ Or you could integrate IPTV Manager optionally, and give the user the option to 
         <setting label="Install IPTV Manager add-on" type="action" action="InstallAddon(service.iptv.manager)" option="close" visible="!System.HasAddon(service.iptv.manager)"/>
         <setting label="Enable IPTV Manager integration" type="bool" id="iptv.enabled" default="true" visible="System.HasAddon(service.iptv.manager)" />
         <setting label="IPTV Manager settings…" type="action" action="Addon.OpenSettings(service.iptv.manager)" enable="eq(-1,true)" option="close" visible="System.HasAddon(service.iptv.manager)" subsetting="true"/>
-        <setting id="iptv.channels_uri" default="plugin://plugin.video.vrt.nu/iptv/channels" visible="false"/>
-        <setting id="iptv.epg_uri" default="plugin://plugin.video.vrt.nu/iptv/epg" visible="false"/>
+        <setting id="iptv.channels_uri" default="plugin://plugin.video.example/iptv/channels" visible="false"/>
+        <setting id="iptv.epg_uri" default="plugin://plugin.video.example/iptv/epg" visible="false"/>
     </category>
 </settings>
 ```
