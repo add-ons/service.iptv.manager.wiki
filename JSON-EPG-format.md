@@ -1,7 +1,57 @@
-The JSON-EPG format (fka. JSONTV format) is an alternative format for the XMLTV format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channel EPG data with all required metadata.
+The JSON-EPG format is an alternative format for the [XMLTV](http://wiki.xmltv.org/index.php/XMLTVFormat) format (as used by Kodi's PVR IPTV Simple add-on) to list TV and Radio channel EPG data with all required metadata.
+
+## JSON-EPG format
 
 *This is a draft for version 1 of the standard.*
 
+The key used in the `epg` dictionary should be the same as the `id` of the channel in the [[JSON-STREAMS format]]. This will be used to link the data to the right channel.
+
+### Attributes
+| Attribute     | Required | Description                                                    |
+|---------------|----------|----------------------------------------------------------------|
+| `start`       | Yes      | The start time of the program in `YYYY-MM-DDTHH:MM:SS` format. |
+| `stop`        | Yes      | The end time of the program in `YYYY-MM-DDTHH:MM:SS` format.   |
+| `title`       | Yes      | The title of the program.                                      |
+| `description` | No       | The description of the program.                                |
+| `subtitle`    | No       | The subtitle of the program. This can be the Episode name.     |
+| `episode`     | No       | The episode number in case of a show in the `S01E01` format.   |
+| `image`       | No       | A URL to an image for this program.                            |
+| `date`        | No       | The original air date for this program.                        |
+
+### Example
+```json
+{
+  "version": 1,
+  "epg": {
+    "een.be": [
+      {
+        "start": "2020-04-01T12:45:00",
+        "stop": "2020-04-01T12:50:00",
+        "title": "My Show",
+        "description": "Description of My Show",
+        "subtitle": "Episode name for My Show",
+        "episode": "S01E05",
+        "image": "https://www.example.com/shows/my-show/s01e05.png",
+        "date": "2018-04-01"
+      }
+    ],
+    "radio1.be": [
+      {
+        "start": "2020-04-01T12:45:00",
+        "stop": "2020-04-01T12:50:00",
+        "title": "My Show",
+        "description": "Description of My Show",
+        "subtitle": "Episode name for My Show",
+        "episode": "S01E05",
+        "image": "https://www.example.com/shows/my-show/s01e05.png",
+        "date": "2018-04-01"
+      }
+    ]
+  }
+}
+```
+
+<!--
 ## Original XMLTV standard
 [XMLTV](http://wiki.xmltv.org/index.php/XMLTVFormat) is an XML based file format for describing TV listings. IPTV providers use XMLTV as the base reference template in their systems, and extend it internally according to their business needs.
 
@@ -58,39 +108,4 @@ The JSON-EPG format (fka. JSONTV format) is an alternative format for the XMLTV 
   </programme>
 </tv>
 ```
-
-## New JSON-EPG standard
-The JSON-EPG v1 format maps the XMLTV information in its own JSON format.
-
-### Example
-```json
-{
-  "version": 1,
-  "epg": {
-    "vrt-een": [
-      {
-        "start": "2020-04-01T12:45:00",
-        "stop": "2020-04-01T12:50:00",
-        "title": "My Show",
-        "description": "Description of My Show",
-        "subtitle": "Episode name for My Show",
-        "episode": "S01E05",
-        "image": "https://www.example.com/shows/my-show/s01e05.png",
-        "date": "2018-04-01"
-      }
-    ],
-    "vrt-radio1": [
-      {
-        "start": "2020-04-01T12:45:00",
-        "stop": "2020-04-01T12:50:00",
-        "title": "My Show",
-        "description": "Description of My Show",
-        "subtitle": "Episode name for My Show",
-        "episode": "S01E05",
-        "image": "https://www.example.com/shows/my-show/s01e05.png",
-        "date": "2018-04-01"
-      }
-    ]
-  }
-}
-```
+-->
