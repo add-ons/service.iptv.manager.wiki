@@ -17,6 +17,7 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 | `episode`     | No       | The episode number in case of a show in the `S01E01` format.   |
 | `image`       | No       | A URL to an image for this program.                            |
 | `date`        | No       | The original air date for this program.                        |
+| `stream`      | No       | An direct `plugin://`-url to play this program.                |
 
 ### Example
 ```json
@@ -32,7 +33,8 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
         "subtitle": "Episode name for My Show",
         "episode": "S01E05",
         "image": "https://www.example.com/shows/my-show/s01e05.png",
-        "date": "2018-04-01"
+        "date": "2018-04-01",
+        "stream": "plugin://plugin.video.example/play/catalog/3F2504E0-4F89-11D3-9A0C-0305E82C3301"
       }
     ],
     "radio1.be": [
