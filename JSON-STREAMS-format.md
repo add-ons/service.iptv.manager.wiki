@@ -31,7 +31,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
 * `vod`  
   This is the endpoint that will be called when video on demand content is requested from the EPG. The endpoint
-  should contain a `{date}` placeholder that will be filled in with the starting time of the program in the
+  should contain a `{date}` placeholder that will be filled in with the time of the middle of the program in the
   `YYYY-MM-DDTHH:MM:SS` format. It's the responsibility of the Add-on to lookup the right program and start
   playback.  
   Example: `plugin://plugin.video.example/play/bbc1/airdate/{date}`
