@@ -20,6 +20,12 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 | `date`        | No       | The original air date for this program.                        |
 | `stream`      | No       | An direct `plugin://`-url to play this program.                |
 
+## More information
+
+* `stream`  
+  This is the endpoint that will be called when this program should play. It will be used in Kodi 19 to directly play a program from the EPG, without using the `vod`-attribute from the JSON-STREAMS.
+  Example: `plugin://plugin.video.example/play/catalog/f71549ba-f985-41c3-916a-6cc3b3305b83`
+
 ### Example
 ```json
 {
