@@ -17,7 +17,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 | `preset`  | No        | The channel's preferred number.
 | `group`   | No        | The group name. Defaults to the name of the Add-on.
 | `radio`   | No        | Defines if this is a Radio channel. Defaults to `false`
-| `vod`     | No        | The `plugin://`-endpoint with a `{date}` placeholder to play a video on demand stream by air date.
+| `vod`     | No        | The `plugin://`-endpoint with some supported placeholders to play a video on demand stream by air date.
 
 ## More information
 
@@ -31,10 +31,12 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
 * `vod`  
   This is the endpoint that will be called when video on demand content is requested from the EPG. The endpoint
-  should contain a `{date}` placeholder that will be filled in with the time of the middle of the program in the
-  `YYYY-MM-DDTHH:MM:SS` format. It's the responsibility of the Add-on to lookup the right program and start
-  playback.  
-  Example: `plugin://plugin.video.example/play/bbc1/airdate/{date}`
+  should contain one of the placeholders below. It's the responsibility of the Add-on to lookup the right program. Note that the timestamps might be outdated when the EPG is renewed since it was last downloaded, so it's recommended to use more then just the `{start}` placeholder.
+  * `{start}`: the time when the program will start in `YYYY-MM-DDTHH:MM:SS` format. 
+  * `{stop}`: the time when the program will end in `YYYY-MM-DDTHH:MM:SS` format. 
+  * `{duration}`: the duration of the program in seconds.
+
+  Example: `plugin://plugin.video.example/play/bbc1/airdate/{start}/{stop}`
 
 
 ### Example
