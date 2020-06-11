@@ -22,11 +22,13 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 ## More information
 
 * `stream`  
-  This is the endpoint that will be called when the channel should play. If no live channel is available, an appropriate error should be shown instead.  
+  This is the endpoint that will be called when the channel should play. If no live channel is available, an appropriate error should be shown instead.
+
   Example: `plugin://plugin.video.example/play/id/vualto_een_geo`
 
 * `logo`  
   This can be an URL to an online image, or a `special://`-URI for a logo embedded in the Add-on itself.  
+
   Example: `special://home/addons/plugin.video.example/resources/logos/radio1.png`
 
 * `vod`  
