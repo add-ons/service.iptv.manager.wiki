@@ -24,6 +24,7 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 
 * `stream`  
   This is the endpoint that will be called when this program should play. It will be used to directly play a program from the EPG, without generating an URI based on the timestamp using the `vod`-attribute from the JSON-STREAMS. If no `stream` is available, the `vod` attribute can still be used to try to play the program.
+
   Example: `plugin://plugin.video.example/play/catalog/f71549ba-f985-41c3-916a-6cc3b3305b83`
 
 ### Example
