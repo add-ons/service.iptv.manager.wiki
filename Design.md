@@ -140,7 +140,7 @@ For add-ons this offers very simple integration (basically an HTTP POST request 
 ### Channels
 This information that needs to be exchanged is pretty limited.
 
-#### JSON (custom)
+#### JSON-STREAMS (new standard)
 *This is now implemented.*
 
 - Convenient for add-ons to integrate in Python
