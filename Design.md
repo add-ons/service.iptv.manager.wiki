@@ -58,8 +58,6 @@ The upside here is that for simple add-ons the add-on could expose other informa
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
 
 ### RunScript
-*This is now implemented.*
-
 One option is to call an add-on by an exposed script.
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
@@ -69,6 +67,8 @@ Arguments can be provided with this call but are limited to `sys.argv` data limi
 **Usable for service → add-on communication**
 
 ### RunPlugin
+*This is now implemented.*
+
 Typically add-ons are being called through the RunPlugin interface which accepts a plugin://-type URL.
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
