@@ -98,7 +98,7 @@ class IPTVManager:
             sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
             sock.connect(('127.0.0.1', self.port))
             try:
-                sock.send(json.dumps(func(self)))
+                sock.sendall(json.dumps(func(self)))
             finally:
                 sock.close()
 
