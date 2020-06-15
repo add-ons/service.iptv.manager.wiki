@@ -147,3 +147,5 @@ def iptv_epg():
     port = int(plugin.args.get('port')[0])
     IPTVManager(port).send_epg()
 ```
+
+> **NOTE:** The above `IPTVManager` class may look a lot more complex than needed, but this is to ensure the socket is opened as quickly as possible, and the data only being sent when available. This offers a nice and clean interface that abstracts the connection-handling out of the data-fetching logic. In the future we may offer an alternative HTTP drop-in replacement.
