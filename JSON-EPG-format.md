@@ -15,7 +15,7 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 | `description` | No       | The description of the program.                                |
 | `subtitle`    | No       | The subtitle of the program. This can be the Episode name.     |
 | `episode`     | No       | The episode number in case of a show in the `S01E01` format.   |
-| `genre`       | No       | The genre of this program.                                     |
+| `genre`       | No       | One or more genres of this program.                            |
 | `image`       | No       | A URL to an image for this program.                            |
 | `date`        | No       | The original air date for this program.                        |
 | `stream`      | No       | An direct `plugin://`-url to play this program.                |
@@ -37,7 +37,7 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
         "start": "2020-04-01T12:45:00",
         "stop": "2020-04-01T12:50:00",
         "title": "My Show",
-        "genre": "Quiz",
+        "genre": ["Quiz"],
         "description": "Description of My Show",
         "subtitle": "Episode name for My Show",
         "episode": "S01E05",
