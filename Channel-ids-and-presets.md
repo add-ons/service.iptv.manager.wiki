@@ -11,69 +11,69 @@ The below list is a convention that both IPTV Manager as well as add-ons and EPG
 Over time we would like to see the presets end up in a channel preset profile per region.
  
 ### Flanders (nl_BE)
-|    # | Channel               | EPG           | Network   | Telenet | Proximus |
-| ---: | --------------------- | ------------- | --------- | ------: | -------: |
-|    1 | één                   | een.be        | VRT       |       2 |        1 |
-|    2 | Canvas                | canvas.be     | VRT       |       4 |        2 |
-|    3 | VTM                   | vtm.be        | DPG Media |       1 |        3 |
-|    4 | VIER                  | vier.be       | SBS BE    |       3 |        4 |
-|    5 | VIJF                  | vijf.be       | SBS BE    |       6 |        5 |
-|    6 | ZES                   | zes.be        | SBS BE    |      14 |       16 |
-|    7 | Vitaya                | vitaya.be     | DPG Media |       7 |        7 |
-|    8 | Q2                    | q2.be         | DPG Media |       5 |        6 |
-|    9 | CAZ                   | caz.be        | DPG Media |       9 |        8 |
-|   10 | CAZ 2                 | caz2.be       | DPG Media |      23 |       18 |
-|   11 | Ketnet Jr             | ketnetjr.be   | VRT       |     N/A |      N/A |
-|   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |
-|   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |
-|    ? | BVN                   | bvn.be        |           |     N/A |      N/A |
-|   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |
-|   21 | XITE                  | xite.be       |           |      44 |      N/A |
-|  201 | ATV (Antwerpen)       | atv.be        | Mediahuis |       8 |      177 |
-|  202 | AVS (Gent)            | avs.be        |           |       8 |      178 |
-|  203 | BRUZZ (Brussel)       | bruzz.be      |           |       8 |      N/A |
-|  204 | Focus TV (WVL)        | focustv.be    |           |       8 |      179 |
-|  205 | RingTV (Vlaamse rand) | ringtv.be     |           |       8 |      180 |
-|  206 | ROB-tv (Oost-Brabant) | robtv.be      | Mediahuis |       8 |      181 |
-|  207 | RTV (Kempen)          | rtv.be        |           |       8 |      182 |
-|  208 | RTV (Mechelen)        | rtv.be        |           |       8 |      183 |
-|  208 | TVL (Limburg)         | tvl.be        | Mediahuis |       8 |      184 |
-|  209 | TV Oost (OVL)         | tvoost.be     | Mediahuis |       8 |      185 |
-|  210 | WTV (WVL)             | wtv.be        |           |       8 |      186 |
-|  801 | Sporza                | sporza.be     | VRT       |     N/A |      N/A |
-|  802 | VRTNWS                | vrtnws.be     | VRT       |     N/A |      N/A |
-|  803 | VTM Nieuws            | vtmnieuws.be  | DPG Media |       ? |        ? |
-|  851 | VRT Events 1          | vrtevents1.be | VRT       |     N/A |      N/A |
-|  852 | VRT Events 2          | vrtevents2.be | VRT       |     N/A |      N/A |
-|  853 | VRT Events 3          | vrtevents3.be | VRT       |     N/A |      N/A |
-|    . |  |  |  |  |  |
-|  901 | Radio 1                       | radio1.be                  | VRT       |     900 |      800 |
-|  902 | Radio 2 VLB                   | radio2vlb.be               | VRT       |     901 |      804 |
-|  903 | Klara                         | klara.be                   | VRT       |     904 |      809 |
-|  904 | StuBru                        | stubru.be                  | VRT       |     903 |      806 |
-|  905 | MNM                           | mnm.be                     | VRT       |     902 |      807 |
-|  906 | Q-music                       | qmusic.be                  | DPG Media |     910 |      820 |
-|  907 | Joe                           | joe.be                     | DPG Media |     911 |      821 |
-|  908 | Nostalgie                     | nostalgie.be               | Mediahuis |     918 |      865 |
-|  909 | Topradio                      | topradio.be                |           |     913 |      N/A |
-|  910 | NRJ                           | nrj.be                     | Mediahuis |     943 |      N/A |
-|  920 | Radio 2 ANT                   | radio2ant.be               | VRT       |     914 |      801 |
-|  921 | Radio 2 LIM                   | radio2lim.be               | VRT       |     915 |      802 |
-|  922 | Radio 2 OVL                   | radio2ovl.be               | VRT       |     916 |      803 |
-|  923 | Radio 2 WVL                   | radio2wvl.be               | VRT       |     917 |      805 |
-|  930 | Radio 1 Classics              | radio1classics.be          | VRT       |     N/A |      N/A |
-|  932 | Radio 2 Bene Bene             | radio2benebene.be          | VRT       |     N/A |      N/A |
-|  933 | Klara Continuo                | klaracontinuo.be           | VRT       |     905 |      810 |
-|  934 | StuBru Tijdloze               | stubrutijdloze.be          | VRT       |     909 |      812 |
-|  935 | StuBru #ikluisterbelgisch     | stubruikluisterbelgisch.be | VRT       |     N/A |      N/A |
-|  936 | StuBru Bruut                  | stubrubruut.be             | VRT       |     N/A |      N/A |
-|  937 | StuBru Hooray                 | stubruhooray.be            | VRT       |     N/A |      N/A |
-|  940 | MNM Hits                      | mnmhits.be                 | VRT       |     906 |      808 |
-|  941 | MNM UrbaNice                  | mnmurbanice.be             | VRT       |     N/A |      N/A |
-|  942 | MNM Back to the 90s & nillies | mnmbacktothe90snillies.be  | VRT       |     N/A |      N/A |
-|  944 | Ketnet Hits                   | ketnethits.be              | VRT       |     N/A |      N/A |
-|  950 | VRTNWS                        | vrtnws.be                  | VRT       |     907 |      811 |
-|  951 | VRT Events                    | vrtevents.be               | VRT       |     N/A |      N/A |
+|    # | Channel               | EPG           | Network   | Telenet | Proximus | TV Vlaanderen |
+| ---: | --------------------- | ------------- | --------- | ------: | -------: | ------------: |
+|    1 | één                   | een.be        | VRT       |       2 |        1 |             1 |
+|    2 | Canvas                | canvas.be     | VRT       |       4 |        2 |             2 |
+|    3 | VTM                   | vtm.be        | DPG Media |       1 |        3 |             3 |
+|    4 | VIER                  | vier.be       | SBS BE    |       3 |        4 |             4 |
+|    5 | VIJF                  | vijf.be       | SBS BE    |       6 |        5 |             6 |
+|    6 | ZES                   | zes.be        | SBS BE    |      14 |       16 |             9 |
+|    7 | Vitaya                | vitaya.be     | DPG Media |       7 |        7 |             7 |
+|    8 | Q2                    | q2.be         | DPG Media |       5 |        6 |             5 |
+|    9 | CAZ                   | caz.be        | DPG Media |       9 |        8 |             8 |
+|   10 | CAZ 2                 | caz2.be       | DPG Media |      23 |       18 |            10 |
+|   11 | Ketnet Jr             | ketnetjr.be   | VRT       |     N/A |      N/A |           N/A |
+|   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |            12 |
+|   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |            11 |
+|    ? | BVN                   | bvn.be        |           |     N/A |      N/A |            19 |
+|   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |               |
+|   21 | XITE                  | xite.be       |           |      44 |      N/A |               |
+|  201 | ATV (Antwerpen)       | atv.be        | Mediahuis |       8 |      177 |               |
+|  202 | AVS (Gent)            | avs.be        |           |       8 |      178 |               |
+|  203 | BRUZZ (Brussel)       | bruzz.be      |           |       8 |      N/A |               |
+|  204 | Focus TV (WVL)        | focustv.be    |           |       8 |      179 |               |
+|  205 | RingTV (Vlaamse rand) | ringtv.be     |           |       8 |      180 |               |
+|  206 | ROB-tv (Oost-Brabant) | robtv.be      | Mediahuis |       8 |      181 |               |
+|  207 | RTV (Kempen)          | rtv.be        |           |       8 |      182 |               |
+|  208 | RTV (Mechelen)        | rtv.be        |           |       8 |      183 |               |
+|  208 | TVL (Limburg)         | tvl.be        | Mediahuis |       8 |      184 |               |
+|  209 | TV Oost (OVL)         | tvoost.be     | Mediahuis |       8 |      185 |               |
+|  210 | WTV (WVL)             | wtv.be        |           |       8 |      186 |               |
+|  801 | Sporza                | sporza.be     | VRT       |     N/A |      N/A |               |
+|  802 | VRTNWS                | vrtnws.be     | VRT       |     N/A |      N/A |               |
+|  803 | VTM Nieuws            | vtmnieuws.be  | DPG Media |       ? |        ? |               |
+|  851 | VRT Events 1          | vrtevents1.be | VRT       |     N/A |      N/A |               |
+|  852 | VRT Events 2          | vrtevents2.be | VRT       |     N/A |      N/A |               |
+|  853 | VRT Events 3          | vrtevents3.be | VRT       |     N/A |      N/A |               |
+|    . |  |  |  |  |  |  |
+|  901 | Radio 1                       | radio1.be                  | VRT       |     900 |      800 |               |
+|  902 | Radio 2 VLB                   | radio2vlb.be               | VRT       |     901 |      804 |               |
+|  903 | Klara                         | klara.be                   | VRT       |     904 |      809 |               |
+|  904 | StuBru                        | stubru.be                  | VRT       |     903 |      806 |               |
+|  905 | MNM                           | mnm.be                     | VRT       |     902 |      807 |               |
+|  906 | Q-music                       | qmusic.be                  | DPG Media |     910 |      820 |               |
+|  907 | Joe                           | joe.be                     | DPG Media |     911 |      821 |               |
+|  908 | Nostalgie                     | nostalgie.be               | Mediahuis |     918 |      865 |               |
+|  909 | Topradio                      | topradio.be                |           |     913 |      N/A |               |
+|  910 | NRJ                           | nrj.be                     | Mediahuis |     943 |      N/A |               |
+|  920 | Radio 2 ANT                   | radio2ant.be               | VRT       |     914 |      801 |               |
+|  921 | Radio 2 LIM                   | radio2lim.be               | VRT       |     915 |      802 |               |
+|  922 | Radio 2 OVL                   | radio2ovl.be               | VRT       |     916 |      803 |               |
+|  923 | Radio 2 WVL                   | radio2wvl.be               | VRT       |     917 |      805 |               |
+|  930 | Radio 1 Classics              | radio1classics.be          | VRT       |     N/A |      N/A |               |
+|  932 | Radio 2 Bene Bene             | radio2benebene.be          | VRT       |     N/A |      N/A |               |
+|  933 | Klara Continuo                | klaracontinuo.be           | VRT       |     905 |      810 |               |
+|  934 | StuBru Tijdloze               | stubrutijdloze.be          | VRT       |     909 |      812 |               |
+|  935 | StuBru #ikluisterbelgisch     | stubruikluisterbelgisch.be | VRT       |     N/A |      N/A |               |
+|  936 | StuBru Bruut                  | stubrubruut.be             | VRT       |     N/A |      N/A |               |
+|  937 | StuBru Hooray                 | stubruhooray.be            | VRT       |     N/A |      N/A |               |
+|  940 | MNM Hits                      | mnmhits.be                 | VRT       |     906 |      808 |               |
+|  941 | MNM UrbaNice                  | mnmurbanice.be             | VRT       |     N/A |      N/A |               |
+|  942 | MNM Back to the 90s & nillies | mnmbacktothe90snillies.be  | VRT       |     N/A |      N/A |               |
+|  944 | Ketnet Hits                   | ketnethits.be              | VRT       |     N/A |      N/A |               |
+|  950 | VRTNWS                        | vrtnws.be                  | VRT       |     907 |      811 |               |
+|  951 | VRT Events                    | vrtevents.be               | VRT       |     N/A |      N/A |               |
 
 Problem is that the known cable providers have different (sometimes inane) conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/downloads/TEL-TVBox-VLNL-D20-200dpi-v2.pdf) *-- 2020*
