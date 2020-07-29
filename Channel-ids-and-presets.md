@@ -29,7 +29,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |    ? | BVN                   | bvn.be        |           |     N/A |      N/A |            19 |
 |   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |               |
 |   21 | XITE                  | xite.be       |           |      44 |      N/A |               |
-|  201 | ATV (Antwerpen)       | atv.be        | Mediahuis |       8 |      177 |               |
+|  201 | ATV (Antwerpen)       | atv.be        | Mediahuis |       8 |      177 |            65 |
 |  202 | AVS (Gent)            | avs.be        |           |       8 |      178 |               |
 |  203 | BRUZZ (Brussel)       | bruzz.be      |           |       8 |      N/A |               |
 |  204 | Focus TV (WVL)        | focustv.be    |           |       8 |      179 |               |
@@ -37,8 +37,8 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |  206 | ROB-tv (Oost-Brabant) | robtv.be      | Mediahuis |       8 |      181 |               |
 |  207 | RTV (Kempen)          | rtv.be        |           |       8 |      182 |               |
 |  208 | RTV (Mechelen)        | rtv.be        |           |       8 |      183 |               |
-|  208 | TVL (Limburg)         | tvl.be        | Mediahuis |       8 |      184 |               |
-|  209 | TV Oost (OVL)         | tvoost.be     | Mediahuis |       8 |      185 |               |
+|  208 | TVL (Limburg)         | tvl.be        | Mediahuis |       8 |      184 |            66 |
+|  209 | TV Oost (OVL)         | tvoost.be     | Mediahuis |       8 |      185 |            64 |
 |  210 | WTV (WVL)             | wtv.be        |           |       8 |      186 |               |
 |  801 | Sporza                | sporza.be     | VRT       |     N/A |      N/A |               |
 |  802 | VRTNWS                | vrtnws.be     | VRT       |     N/A |      N/A |               |
