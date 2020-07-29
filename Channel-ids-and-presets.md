@@ -78,3 +78,4 @@ Over time we would like to see the presets end up in a channel preset profile pe
 Problem is that the known cable providers have different (sometimes inane) conventions.
 - [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/downloads/TEL-TVBox-VLNL-D20-200dpi-v2.pdf) *-- 2020*
 - [Proximus](https://www.proximus.be/dam/jcr:810fbecd-d01e-4c11-836e-73cdae9ef3ca/cdn/sites/support/en/pdf/tv-channels-flanders-nl~2020-04-02-16-06-07~cache.pdf) *-- 2020*
+- [TV Vlaanderen](https://m7cdn.io//tvvlaanderen/pdfs/zenderlijsten/zenderlijst-tv-vlaanderen-satelliet.pdf) *-- 2020*
