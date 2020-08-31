@@ -9,6 +9,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)
 - [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio)
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go)
+- [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)
 - [Yelo](https://github.com/add-ons/plugin.video.yelo)
 
 ## Potentially every VOD add-on offering live TV/radio or EPG
