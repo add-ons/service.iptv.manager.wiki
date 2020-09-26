@@ -1,7 +1,5 @@
 IPTV Manager supports channel presets coming from the add-on.
 
-*While originally this looked like a good solution, in practice if multiple add-ons offer the same channels this quickly goes wrong. So we abandoned the idea altogether.*
-
 ## Predefined channel preset profiles per regio/language
 Obviously this is not very useful, except maybe for regional channels. We think that it is better that IPTV Manager supports custom (regional) channel presets. This would mean that IPTV Manager either auto-selects channel preset profiles based on Country/Region + Language, or leaves it up to the user to select a preset profile from a list.
 
