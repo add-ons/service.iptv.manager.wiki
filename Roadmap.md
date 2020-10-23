@@ -14,6 +14,8 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - ~Use add-on icon as logo when logo is missing~
 
 ## Nice to haves
+In our opinion some of the below functionality should be part of PVR IPTV Simple, or an alternative PVR add-on.
+IPTV Manager should be one of the users of this PVR add-on, not the only one.
 - **Integrate HTTP REST API for IPTV Simple (and maybe also for add-ons)**
 - Support internet locations for external channel listings and EPG information
 - Support M3U8 for channel listings
