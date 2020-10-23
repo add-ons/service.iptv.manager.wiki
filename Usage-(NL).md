@@ -20,3 +20,16 @@ Als je een programma wil bekijken, of het huidige programma vanaf het begin wil 
     <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-playwith.png" width=405></td>
   </tr>
 </table>
+
+## Kanalen beheren
+Sommige kanalen kunnen dubbel voorkomen als deze beschikbaar zijn via meerdere Add-ons. Het kan dan zinvol zijn om het kanaal met de laagste kwaliteit uit te schakelen. Dit kan je doen door in de **Instellingen** van Kodi naar **PVR & Live TV** te gaan, en daar voor **Beheer kanalen** te kiezen. In dit venster kan je kanalen uitschakelen door de checkbox bij **Actief** uit te zetten. Soms is het nodig om IPTV Manager eens te laten refreshen voordat het kanaal verdwijnt uit de gids.
+
+<table>
+  <tr>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-manage-channels-1.png" width=405></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-manage-channels-2.png" width=405></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-manage-channels-3.png" width=405></td>
+  </tr>
+</table>
