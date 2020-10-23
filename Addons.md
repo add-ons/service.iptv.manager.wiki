@@ -2,8 +2,8 @@
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
 ## Free to use
-- [RegioTV](https://github.com/add-ons/plugin.video.regiotv) *→ Only channel listing*
-- [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) *→ Only channel listing*
+- [RegioTV](https://github.com/add-ons/plugin.video.regiotv) *→ Only live TV*
+- [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) *→ Only live radio*
 
 ## Account required
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) *→ Only VOD support*
@@ -12,4 +12,4 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
 ## Paid subscription
 - [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)
-- [Yelo](https://github.com/add-ons/plugin.video.yelo) *→ No VOD support*
+- [Yelo](https://github.com/add-ons/plugin.video.yelo) *→ Only live TV*
