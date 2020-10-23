@@ -19,7 +19,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-3. Bevestig de vragen om de afhankelijkheden te installeren.
+3. Bevestig de vragen om de afhankelijkheden te installeren door **OK** te kiezen.
 
 <table>
   <tr>
