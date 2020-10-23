@@ -1,9 +1,3 @@
-[![GitHub release](https://img.shields.io/github/release/add-ons/service.iptv.manager.svg?include_prereleases)](https://github.com/add-ons/service.iptv.manager/releases)
-[![Build Status](https://img.shields.io/github/workflow/status/add-ons/service.iptv.manager/CI/master)](https://github.com/add-ons/service.iptv.manager/actions?query=branch%3Amaster)
-[![Codecov status](https://img.shields.io/codecov/c/github/add-ons/service.iptv.manager/master)](https://codecov.io/gh/add-ons/service.iptv.manager/branch/master)
-[![License: GPLv3](https://img.shields.io/badge/License-GPLv3-yellow.svg)](https://opensource.org/licenses/GPL-3.0)
-[![Contributors](https://img.shields.io/github/contributors/add-ons/service.iptv.manager.svg)](https://github.com/add-ons/service.iptv.manager/graphs/contributors)
-
 # IPTV Manager
 This service add-on allows supported Kodi add-ons to integrates their Live TV and Radio Channels in the Kodi TV and Radio integration.
 
@@ -14,9 +8,6 @@ does not require a backend like TVHeadend since it handles all the streams insid
 
 > **Note:** IPTV Manager is still under development, and things might still change. The goal is to create an Add-on that
 > can be included in the Kodi Add-on Repository, so we need to find a way that works best.
-
-## Features
-* Integrates Live Radio and TV Channels with EPG data in Kodi from supported Kodi add-ons
 
 ## Screenshots
 <table>
