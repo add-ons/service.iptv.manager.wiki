@@ -1,4 +1,4 @@
-* [Wiki Homepage](Home)
+[Wiki Homepage](Home)
 
 **User documentation:**
 * [Installation](Installation) ([NL](Installation-(NL)))
