@@ -46,7 +46,7 @@ We could also scan add-on directories for a standardized *iptv.json* file in the
 
 > **NOTE:** Since this means we also have to scan add-on directories, this would be **in violation of kodidev rules** for inclusion in the official Kodi repository.
 
-The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON M3U format (streams)]]-formatted file, which would not require any change to the add-on.
+The upside here is that for simple add-ons the add-on could expose other information as well from the **channels** pointing to a local [[JSON STREAMS-format]]-formatted file, which would not require any change to the add-on.
 ```json
 {
     "channels": "channels.json",
