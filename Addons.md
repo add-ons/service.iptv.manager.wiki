@@ -5,7 +5,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) *→ Only live radio*
 
 ## Account required
-- [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) *→ Only VOD support*
+- [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) *→ Only Video on Demand*
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)
 - [VTM GO](https://github.com/add-ons/plugin.video.vtm.go)
 
