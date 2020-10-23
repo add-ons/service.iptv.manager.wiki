@@ -52,7 +52,6 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
       "stream": "plugin://plugin.video.example/play/id/vualto_een_geo",
       "logo": "https://example.com/logo/een.png",
       "group": "VRT TV",
-      "radio": false,
       "vod": "plugin://plugin.video.example/play/eenbe/airdate/{date}"
     },
     {
