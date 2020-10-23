@@ -3,7 +3,7 @@ The most important stakeholders in **IPTV Manager** are the Kodi users.
 As a user you can have an impact by providing feedback, testing releases and helping others on GitHub.
 
 ## Add-on developers
-The [[existing add-ons|Addons]] that already implemented IPTV Manager support.
+The [[existing add-ons|Supported-Addons]] that already implemented IPTV Manager support.
 
 ## Potentially every VOD add-on offering live TV/radio or EPG
 Every add-on offering Live TV or Live Radio playback, or has EPG information and VOD content, could offer these streams in the Kodi TV and Radio sections through PVR IPTV Simple, both a listing among other (favorite) channels, as well as with full EPG information if this is made available.
