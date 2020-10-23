@@ -127,13 +127,13 @@ For add-ons this offers very simple integration (basically an HTTP POST request 
 ## Possible solutions for inter-addon communication
 
 ### Communication from service to add-on
-- RunPlugin *-- implemented*
+- RunPlugin *→ implemented*
 - RunScript
 
 ### Communication back from add-on to service
 - File-based
-- Socket-based *-- implemented*
-- HTTP-based *-- wanted*
+- Socket-based *→ implemented*
+- HTTP-based *→ wanted*
 
 ## Data formats
 
