@@ -11,7 +11,6 @@ Ga naar **Addons** en selecteer **Zoeken**.
   </tr>
 </table>
 
-### Vind IPTV Manager
 Zoek naar **iptv** en selecteer **Script - IPTV Manager** in de lijst en kies voor **Installeren**.
 
 <table>
