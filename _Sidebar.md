@@ -1,15 +1,11 @@
-[Wiki Homepage](Home)
+* [Wiki Homepage](Home)
 
----
-
-End user docs:
+# End user docs:
 * [Installation](Installation) ([NL](Installation-(NL)))
 * [Usage](Usage) ([NL](Usage-(NL)))
 * [Channel IDs](Channel-ids-and-presets)
 
----
-
-Developer docs:
+# Developer docs:
 * [Integration](Integration)
 * [Design](Design)
 * [JSON-STREAMS format](JSON-STREAMS-format)
