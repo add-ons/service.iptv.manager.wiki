@@ -5,7 +5,7 @@ Ga naar **TV** in het hoofdmenu van Kodi. Je kan naar **Kanalen** gaan om een ov
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-channels.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-channels.png" width=405></td>
   </tr>
 </table>
 
@@ -16,7 +16,7 @@ Als je een programma wil bekijken, of het huidige programma vanaf het begin wil 
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-guide.png" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-playwith.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-guide.png" width=405></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/usage-playwith.png" width=405></td>
   </tr>
 </table>
