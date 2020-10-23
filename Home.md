@@ -4,7 +4,6 @@ This service add-on allows supported Kodi add-ons to integrates their Live TV an
 ## Supported Add-ons
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 - [RegioTV](https://github.com/add-ons/plugin.video.regiotv)
-- [Streamz](https://github.com/add-ons/plugin.video.streamz)
 - [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)
 - [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes) *(only VOD support)*
 - [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)
