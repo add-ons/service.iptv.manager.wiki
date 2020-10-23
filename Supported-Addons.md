@@ -1,5 +1,6 @@
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
+
 | Name                                                                  | Live TV / Radio        | Video on Demand        |
 |-----------------------------------------------------------------------|------------------------|------------------------|
 | **Free**                                                              |                        |                        |
