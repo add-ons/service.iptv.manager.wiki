@@ -1,6 +1,6 @@
 # Installatie van IPTV Manager
 
-Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons zoals [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) en [VTM GO](https://github.com/add-ons/plugin.video.vtm.go/) geïnstalleerd hebt en je ingelogd bent.
+Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons zoals [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) en [VTM GO](https://github.com/add-ons/plugin.video.vtm.go/) geïnstalleerd hebt en dat je er al eens ingelogd hebt met je inloggegevens.
 
 1. Ga naar **Addons** en selecteer **Zoeken**.
 
@@ -10,7 +10,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-2. Zoek naar **iptv** en selecteer **IPTV Manager** in de lijst en kies voor **Installeren**.
+2. Zoek naar **iptv** en selecteer **Script - IPTV Manager** in de lijst en kies voor **Installeren**.
 
 <table>
   <tr>
@@ -35,7 +35,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-5. Ga naar **IPTV Simple**, kies voor **Configureer IPTV Simple automatisch...** en bevestig dat de aanpassingen mogen gebeuren.
+5. Ga naar **IPTV Simple**, kies voor **Configureer IPTV Simple automatisch…** en bevestig dat de aanpassingen mogen gebeuren.
 
 <table>
   <tr>
@@ -47,7 +47,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-6. Ga vervolgens naar **Kanalen** en kies voor **Vernieuw kanalenlijst en gids nu...**. Dit kan even duren. Dit moet enkel de eerste keer gebeuren, vanaf nu zal dit automatisch gebeuren elke 6 uur. Dit interval kan je hier ook aanpassen.
+6. Ga vervolgens naar **Kanalen** en kies voor **Vernieuw kanalenlijst en gids nu…**. Dit kan even duren. Dit moet enkel de eerste keer gebeuren, vanaf nu zal dit automatisch gebeuren elke 6 uur. Dit interval kan je hier ook aanpassen.
 
 <table>
   <tr>
