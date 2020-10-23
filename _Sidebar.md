@@ -1,3 +1,5 @@
+* [Home](Home)
+
 # End user documentation:
 * [Installation](Installation) ([NL](Installation-(NL)))
 * [Channel IDs](Channel-ids-and-presets)
