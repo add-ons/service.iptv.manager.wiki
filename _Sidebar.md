@@ -3,7 +3,7 @@
 **User documentation:**
 - [[Installation]] ([[NL|Installation-(NL)]])
 - [[Usage]] ([[NL|Usage-(NL)]])
-- [[Supported add-ons|Addons]]
+- [[Supported add-ons|Supported-Addons]]
 
 
 **Development:**
