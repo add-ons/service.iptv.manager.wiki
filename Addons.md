@@ -1,4 +1,4 @@
-# Add-ons with IPTV Manager integration
+# Supported add-ons
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
 ## Free to use
