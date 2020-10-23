@@ -1,10 +1,10 @@
 * [Home](Home)
 
-# End user documentation:
+# End user docs:
 * [Installation](Installation) ([NL](Installation-(NL)))
 * [Channel IDs](Channel-ids-and-presets)
 
-# Developer documentation:
+# Developer docs:
 * [Integration](Integration)
 * [Design](Design)
 * [JSON-STREAMS format](JSON-STREAMS-format)
