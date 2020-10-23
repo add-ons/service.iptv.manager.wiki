@@ -1,0 +1,1 @@
+*Feel free to add to or improve this Wiki space. Questions can be asked by [opening an issue](https://github.com/add-ons/service.iptv.manager/issues/new?template=propose_feature.md).*
