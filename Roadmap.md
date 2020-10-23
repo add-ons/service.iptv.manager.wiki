@@ -24,9 +24,6 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - Unit testing
 - ~Support VOD playback from EPG (TV Guide) information~
 
-## Known hurdles for upstream acceptance
-- PVR IPTV Simple settings are currently being replaced (with user consent only!)
-
 ## Kodi improvements
 - PVR IPTV Simple needs to be restarted to read new/changed content
 - PVR IPTV Simple shows channels without EPG also in timeline
