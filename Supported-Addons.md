@@ -12,3 +12,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) | ✔ Yes            | ✔ Yes           | ✔ Yes           |
 | [Yelo](https://github.com/add-ons/plugin.video.yelo)                  | ✔ Yes            | ✔ Yes           | ✗ No            |
 
+
+![No](images/no.png)
+
+![Yes](images/yes.png)
