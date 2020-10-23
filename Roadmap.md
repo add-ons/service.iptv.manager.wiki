@@ -12,6 +12,7 @@ Since the concept of creating IPTV Manager lots of ideas have been coined and so
 - ~Update IPTV Simple settings with explicit user consent~
 - ~Use add-on name as group name when group is missing~
 - ~Use add-on icon as logo when logo is missing~
+- ~Support VOD playback from EPG (TV Guide) information~
 
 ## Nice to haves
 In our opinion some of the below functionality should be part of PVR IPTV Simple, or an alternative PVR add-on.
@@ -23,8 +24,6 @@ IPTV Manager should be one of the users of this PVR add-on, not the only one.
 - Support merging extra user-supplied channels, JSON-M3U, M3U8, JSONTV and XMLTV files
 - Support for compressed (.gz and .xz) JSONTV and XMLTV files
 - Support [[channel preset profiles|Channel ids and presets]] for country/regions and languages (e.g. Flanders)
-- Unit testing
-- ~Support VOD playback from EPG (TV Guide) information~
 
 ## Kodi improvements
 - PVR IPTV Simple needs to be restarted to read new/changed content
