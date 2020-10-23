@@ -63,4 +63,4 @@ Ga vervolgens naar **Kanalen** en kies voor **Vernieuw kanalenlijst en gids nuâ€
 </table>
 
 ### Geniet van TV en Radio integratie
-Voila. Vanaf nu zijn alle TV en Radio kanalen van deze add-ons beschikbaar in het TV en Radio overzicht van Kodi.
+Voila. Vanaf nu zijn alle TV en Radio kanalen van deze add-ons beschikbaar in het TV en Radio overzicht van Kodi. Hoe dit werkt zie je in de [gebruikershandleiding](Usage-(NL)).
