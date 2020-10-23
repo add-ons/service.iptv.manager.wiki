@@ -1,7 +1,7 @@
 # Add-ons with IPTV Manager integration
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
-## Free add-ons
+## Free to use
 - [RegioTV](https://github.com/add-ons/plugin.video.regiotv) *→ Only channel listing*
 - [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) *→ Only channel listing*
 
