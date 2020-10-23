@@ -10,7 +10,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-2. Zoek naar **IPTV Manager**. Selecteer **IPTV Manager** in de lijst en kies voor **Installeren**.
+2. Zoek naar **iptv** en selecteer **IPTV Manager** in de lijst en kies voor **Installeren**.
 
 <table>
   <tr>
