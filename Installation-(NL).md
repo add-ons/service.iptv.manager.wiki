@@ -6,7 +6,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-1.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-1.png" width=405></td>
   </tr>
 </table>
 
@@ -14,8 +14,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-2a.png" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-2b.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-2a.png" width=405></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-2b.png" width=405></td>
   </tr>
 </table>
 
@@ -23,7 +23,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-3.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-3.png" width=405></td>
   </tr>
 </table>
 
@@ -31,7 +31,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-4.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-4.png" width=405></td>
   </tr>
 </table>
 
@@ -39,9 +39,11 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5a.png" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5b.png" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5c.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5a.png" width=405></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5b.png" width=405></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-5c.png" width=405></td>
   </tr>
 </table>
 
@@ -49,7 +51,7 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
 
 <table>
   <tr>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-6a.png" width=270></td>
-    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-6b.png" width=270></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-6a.png" width=405></td>
+    <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-6b.png" width=405></td>
   </tr>
 </table>
