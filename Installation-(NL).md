@@ -1,8 +1,9 @@
 # Installatie van IPTV Manager
 
-Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons zoals [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu) en [VTM GO](https://github.com/add-ons/plugin.video.vtm.go/) geïnstalleerd hebt en dat je er al eens ingelogd hebt met je inloggegevens.
+Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons zoals [VTM GO](https://github.com/add-ons/plugin.video.vtm.go/), [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu), [Regio TV](https://github.com/add-ons/plugin.video.regiotv/) of [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio/) geïnstalleerd hebt en, indien nodig, dat je er al eens ingelogd hebt met je inloggegevens.
 
-1. Ga naar **Addons** en selecteer **Zoeken**.
+### Zoek IPTV Manager
+Ga naar **Addons** en selecteer **Zoeken**.
 
 <table>
   <tr>
@@ -10,7 +11,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-2. Zoek naar **iptv** en selecteer **Script - IPTV Manager** in de lijst en kies voor **Installeren**.
+### Vind IPTV Manager
+Zoek naar **iptv** en selecteer **Script - IPTV Manager** in de lijst en kies voor **Installeren**.
 
 <table>
   <tr>
@@ -19,7 +21,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-3. Bevestig de vragen om de afhankelijkheden te installeren door **OK** te kiezen.
+### Installeer IPTV Manager
+Bevestig de vragen om de afhankelijkheden te installeren door **OK** te kiezen.
 
 <table>
   <tr>
@@ -27,7 +30,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-4. Open **IPTV Manager** vanuit **Add-ons**, of kies voor **Configureren** in het Add-on overzicht van **IPTV Manager**.
+### IPTV Manager instellen
+Open **IPTV Manager** vanuit **Add-ons**, of kies voor **Configureren** in het Add-on overzicht van **IPTV Manager**.
 
 <table>
   <tr>
@@ -35,7 +39,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-5. Ga naar **IPTV Simple**, kies voor **Configureer IPTV Simple automatisch…** en bevestig dat de aanpassingen mogen gebeuren.
+### IPTV Simple instellen
+Ga naar **IPTV Simple**, kies voor **Configureer IPTV Simple automatisch…** en bevestig dat de aanpassingen mogen gebeuren.
 
 <table>
   <tr>
@@ -47,7 +52,8 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
   </tr>
 </table>
 
-6. Ga vervolgens naar **Kanalen** en kies voor **Vernieuw kanalenlijst en gids nu…**. Dit kan even duren. Dit moet enkel de eerste keer gebeuren, vanaf nu zal dit automatisch gebeuren elke 6 uur. Dit interval kan je hier ook aanpassen.
+### Kanalen vernieuwen
+Ga vervolgens naar **Kanalen** en kies voor **Vernieuw kanalenlijst en gids nu…**. Dit kan even duren. Dit moet enkel de eerste keer gebeuren, vanaf nu zal dit automatisch gebeuren elke 6 uur. Dit interval kan je hier ook aanpassen.
 
 <table>
   <tr>
@@ -55,3 +61,6 @@ Voor dit voorbeeld gaan we er vanuit dat je al een aantal ondersteunde Add-ons z
     <td><img src="https://github.com/add-ons/service.iptv.manager/wiki/images/nl/installation-6b.png" width=405></td>
   </tr>
 </table>
+
+### Geniet van TV en Radio integratie
+Voila. Vanaf nu zijn alle TV en Radio kanalen van deze add-ons beschikbaar in het TV en Radio overzicht van Kodi.
