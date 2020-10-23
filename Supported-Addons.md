@@ -2,8 +2,8 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
 
 
-| Name                                        | Live TV / Radio | Video on Demand | Author
-|-----------------------------------------------------------------------|----|----|-----------
+| Name                                                                  | Live | VOD | Author
+|-----------------------------------------------------------------------|------|-----|-----------
 | **No subscription needed** | | |
 | [RegioTV](https://github.com/add-ons/plugin.video.regiotv)            | ✔️  | ❌ | @dagwieers
 | [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio)        | ✔️  | ❌ | @dagwieers
