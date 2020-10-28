@@ -10,7 +10,7 @@
 **Development:**
 - [[Integration]]
 - [[Design]]
-- [[JSON-STREAMS format]]
 - [[JSON-EPG format]]
+- [[JSON-STREAMS format]]
 - [[Roadmap]]
 - [[Stakeholders]]
