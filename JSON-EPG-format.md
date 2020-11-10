@@ -68,11 +68,13 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
           },
           {
             "type": "actor",
-            "name": "Kit Harington"
+            "name": "Kit Harington",
+            "role": "Jon Snow"
           },
           {
             "type": "actor",
-            "name": "Emilia Clarke"
+            "name": "Emilia Clarke",
+            "role": "Daenerys Targaryen"
           }
         ]
       }
