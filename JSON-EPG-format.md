@@ -15,15 +15,24 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 | `description` | No       | The description of the program.                                |
 | `subtitle`    | No       | The subtitle of the program. This can be the Episode name.     |
 | `episode`     | No       | The episode number in case of a show in the `S01E01` format.   |
-| `genre`       | No       | The genre of this program.                            |
+| `genre`       | No       | The genre of this program.                                     |
 | `image`       | No       | A URL to an image for this program.                            |
 | `date`        | No       | The original air date for this program.                        |
+| `credits`     | No       | A list of credits for this program.                            |
 | `stream`      | No       | An direct `plugin://`-url to play this program.                |
 
 ## More information
 
+* `credits`  
+  An optional list of credits can be supplied for this program. A credit is an object with the property `type` that can be `actor`, `director` or `writer`, and a property `name` that contains the name of the person.
+
+  Examples:
+  * `{"type": "director", "name": "David Benioff"}`
+  * `{"type": "writer", "name": "George R.R. Martin"}`
+  * `{"type": "actor", "name": "Kit Harington"}`
+
 * `stream`  
-  This is the endpoint that will be called when this program should play. It will be used to directly play a program from the EPG, without generating an URI based on the timestamp using the `vod`-attribute from the JSON-STREAMS. If no `stream` is available, the `vod` attribute can still be used to try to play the program.
+  This is the endpoint that will be called when this program should play. It will be used to directly play a program from the EPG.
 
   Example: `plugin://plugin.video.example/play/catalog/f71549ba-f985-41c3-916a-6cc3b3305b83`
 
@@ -43,7 +52,29 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
         "episode": "S01E05",
         "image": "https://www.example.com/shows/my-show/s01e05.png",
         "date": "2018-04-01",
-        "stream": "plugin://plugin.video.example/play/catalog/3F2504E0-4F89-11D3-9A0C-0305E82C3301"
+        "stream": "plugin://plugin.video.example/play/catalog/3F2504E0-4F89-11D3-9A0C-0305E82C3301",
+        "credits": [
+          {
+            "type": "director",
+            "name": "David Benioff"
+          },
+          {
+            "type": "director",
+            "name": "D.B. Weiss"
+          },
+          {
+            "type": "writer",
+            "name": "George R.R. Martin"
+          },
+          {
+            "type": "actor",
+            "name": "Kit Harington"
+          },
+          {
+            "type": "actor",
+            "name": "Emilia Clarke"
+          }
+        ]
       }
     ],
     "radio1.be": [
