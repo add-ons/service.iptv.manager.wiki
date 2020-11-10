@@ -20,6 +20,9 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
 ## More information
 
+* `id`  
+  This is only required when you also provide EPG data in the JSON-EPG structure. The EPG data will be linked to the channel with this `id`.
+
 * `stream`  
   This is the endpoint that will be called when the channel should play. If no live channel is available, an appropriate error should be shown instead.
 
