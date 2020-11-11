@@ -24,7 +24,7 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 ## More information
 
 * `credits`  
-  An optional list of credits can be supplied for this program. A credit is an object with the property `type` that can be `actor`, `director` or `writer`, and a property `name` that contains the name of the person. For the type `actor`, an optional property `role` can be added to give the name of the Character that is played.
+  An optional list of credits can be supplied for this program. A credit is an object with the property `type` that can be `actor`, `director`, `writer`, `adapter`, `producer`, `composer`, `editor`, `presenter`, `commentator` or `guest`, and a property `name` that contains the name of the person. For the type `actor`, an optional property `role` can be added to give the name of the character that is played.
 
   Examples:
   * `{"type": "director", "name": "David Benioff"}`
