@@ -68,8 +68,9 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |  935 | StuBru #ikluisterbelgisch     | stubruikluisterbelgisch.be | VRT       |     N/A |      N/A |               |
 |  936 | StuBru Bruut                  | stubrubruut.be             | VRT       |     N/A |      N/A |               |
 |  937 | StuBru Hooray                 | stubruhooray.be            | VRT       |     N/A |      N/A |               |
+|  937 | StuBru Untz                   | stubruuntz.be              | VRT       |     N/A |      N/A |               |
 |  940 | MNM Hits                      | mnmhits.be                 | VRT       |     906 |      808 |               |
-|  941 | MNM UrbaNice                  | mnmurbanice.be             | VRT       |     N/A |      N/A |               |
+|  941 | MNM Juice                     | mnmjuice.be                | VRT       |     N/A |      N/A |               |
 |  942 | MNM Back to the 90s & nillies | mnmbacktothe90snillies.be  | VRT       |     N/A |      N/A |               |
 |  944 | Ketnet Hits                   | ketnethits.be              | VRT       |     N/A |      N/A |               |
 |  950 | VRTNWS                        | vrtnws.be                  | VRT       |     907 |      811 |               |
