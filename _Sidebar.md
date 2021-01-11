@@ -1,9 +1,9 @@
 [[Wiki Homepage|Home]]
 
 **User documentation:**
+- [[Frequent questions]]
 - [[Installation]] ([[NL|Installation (NL)]])
 - [[Usage]] ([[NL|Usage (NL)]])
-- [[Frequent questions]]
 - [[Supported add-ons|Supported Addons]]
 
 
