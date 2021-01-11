@@ -52,7 +52,7 @@ Go to **IPTV Simple**, select **Configure IPTV Simple automatically...** and con
 </table>
 
 ### Renew Channels
-Then go to **channels** and choose **Renew channel list and guide now...**. This may take a while. This should only happen the first time, from now on it will happen automatically every 6 hours. You can also change this interval here.
+Then go to **channels** and choose **Renew channel list and guide now...**. This may take a while. This should only happen the first time, from now on it will happen automatically every 24 hours. You can also change this interval here.
 
 <table>
   <tr>
