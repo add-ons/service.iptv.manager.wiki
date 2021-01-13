@@ -161,6 +161,8 @@ This information that needs to be exchanged is pretty limited.
 > **NOTE:** More information on the new JSON-STREAMS standard is available from [[JSON-STREAMS format]].
 
 #### M3U
+*Not withheld.*
+
 - Known standard
 - Used by iptvsimple natively
 - Requires parsing in IPTV Manager
@@ -175,12 +177,16 @@ This information that needs to be exchanged is pretty limited.
 > **NOTE:** More information on the new JSON-EPG standard is available from [[JSON-EPG format]].
 
 #### XMLTV
+*Not withheld.*
+
 - Known standard
 - Used by iptvsimple natively
 - Requires parsing in IPTV Manager
 - Some add-ons may have this information already in XMLTV format
 
 #### JSON (XMLTV-based using Badgerfish or Abdera)
+*Not withheld.*
+
 - Maps to XMLTV, which is used by iptvsimple natively
 - Known standard
 - Cumbersome for integration
