@@ -20,6 +20,8 @@ The IPTV Manager design is based on the following requirements:
 The first task for the IPTV Manager is to determine which add-on has support for IPTV Manager. One option would be for the add-on to register with the IPTV Manager, but that is cumbersome (when does an add-on do this?). Another option is to advertise this information to IPTV Manager:
 
 ### Require **service.iptv.manager** in addon.xml
+*Not withheld*
+
 This is the cleanest option. The add-on advertises that it (optionally) requires **service.iptv.manager** and IPTV Manager simply queries all add-ons if it is listed as a requirement.
 
 > **NOTE:** However at the moment there is no Kodi interface to check for add-on requirements, which means we have to read *addon.xml* files from add-ons which is **in violation of kodidev rules** for inclusion in the official Kodi repository.
@@ -35,6 +37,8 @@ Another option is to advertise support through the settings.xml as hidden settin
 IPTV Manager would check add-on settings for **iptv.enabled** and act on it. Possibly caching this information so it doesn't have to scan very often.
 
 ### Advertise using iptv.json in add-on directory
+*Not withheld*
+
 We could also scan add-on directories for a standardized *iptv.json* file in the add-on directory. This file could advertise other information:
 ```json
 {
@@ -58,6 +62,8 @@ The upside here is that for simple add-ons the add-on could expose other informa
 One problem in Kodi currently is communication between a service and an add-on that may not have a running service.
 
 ### RunScript
+*Not withheld*
+
 One option is to call an add-on by an exposed script.
 
 Unfortunately this interface does not allow for returning information to the requester. So this is only useful to initiate something, but is no message-passing mechanism.
@@ -78,6 +84,8 @@ Arguments can be provided with this call but are limited to `sys.argv` data limi
 **Usable for service → add-on communication**
 
 ### JSON-RPC
+*Not withheld*
+
 Unlike RunScript and RunAddon, JSON-RPC is a mechanism that supports returning information to the requester. Unfortunately, JSON-RPC requires the receiver to have a service running, and therefore is not a suitable candidate for calling an add-on as it would require add-ons to have a service running. We do not want to impose this complexity on add-on developers.
 
 JSON-RPC could be a mechanism for an add-on to return information to the IPTV Manager service.
@@ -87,6 +95,8 @@ JSON-RPC could be a mechanism for an add-on to return information to the IPTV Ma
 **~Usable for add-on → service communication~**
 
 ### Named pipes
+*Not withheld*
+
 If we have a mechanism to tell the add-on to subscribe to a named pipe, we could have the add-on send information over a named pipe back to the IPTV Service.
 
 The advantages of named pipes are that they do not require disk-based access and have no imposed data limit, which are important features.
@@ -95,6 +105,8 @@ The downside is that they only work on Unix, so this is not acceptable as a solu
 
 
 ### File-based communication
+*Not withheld*
+
 Another option we have is to write data to a **tmpfs** based file-system. We need to avoid doing writes to an SD card, and most (if not all) systems with SD cards make use of **tmpfs** for `/tmp` which makes the a possible candidate.
 
 There is no data limit and service can communicate the location via another mechanism.
