@@ -1,5 +1,5 @@
 # IPTV Manager
-This service add-on allows supported Kodi add-ons to integrates their Live TV and Radio Channels in the Kodi TV and Radio integration.
+This service add-on allows supported Kodi add-ons to integrate their Live TV and Radio channels in the Kodi TV and Radio section.
 
 You can get an overview of supported Add-ons at [Supported addons](Supported-Addons).
 
