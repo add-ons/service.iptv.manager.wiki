@@ -122,8 +122,7 @@ class IPTVManager:
     def send_epg(self):
         """Return JSON-EPG formatted information to IPTV Manager"""
         from resources.lib.tvguide import TVGuide
-        epg_data = TVGuide().get_epg_data()
-        return dict(version=1, epg=epg_data)
+        return dict(version=1, epg=TVGuide().get_epg_data())
 ```
 
 And finally you need to link the incoming requests to the respective routine that sends the data structure over a socket (here we use the popular **routing** module for this):
