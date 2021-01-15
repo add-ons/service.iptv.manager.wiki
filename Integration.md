@@ -149,7 +149,7 @@ def iptv_epg():
 
 > **NOTE:** The above `IPTVManager` class may look a lot more complex than needed, but this is to ensure the socket is opened as quickly as possible, and the data only being sent when available. This offers a nice and clean interface that abstracts the connection-handling out of the data-fetching logic. In the future we may offer an alternative HTTP drop-in replacement.
 
-### Reference implementation
+## Reference implementation
 We decided to use an actual Kodi add-on as the reference implementation. Our choice is the [Red Bull TV add-on](https://github.com/add-ons/plugin.video.redbull.tv) as it is an internationally known add-on, the content is open to anyone and high quality even, and people can relate to the implementation. (REST API)
 
 The following files have been modified for IPTV Manager integration:
@@ -157,3 +157,8 @@ The following files have been modified for IPTV Manager integration:
 - [resources/lib/iptvmanager.py](https://github.com/add-ons/plugin.video.redbull.tv/blob/master/resources/lib/iptvmanager.py)  →  *Wraps the data structure into a TCP socket request*
 - [resources/lib/redbull.py](https://github.com/add-ons/plugin.video.redbull.tv/blob/master/resources/lib/redbull.py#L52-L94)  →  *Returns the actual Channels and EPG data lookup*
 - [resources/settings.xml](https://github.com/add-ons/plugin.video.redbull.tv/blob/master/resources/settings.xml)  →  *Enables IPTV Manager discovery and user controls*
+
+## Contact
+If you would like to discuss the implementation or integration bits, we have [an internal Slack #iptvmanager channel]() on [the Add-ons developer organisation](https://github.com/add-ons).
+
+Please send your email address to [@michaelarnauts](https://github.com/michaelarnauts) or [@dagwieers](https://github.com/dagwieers) to get an invitation for the Add-ons developer organisation and the Slack channel.
