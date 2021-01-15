@@ -161,6 +161,6 @@ The following files have been modified for IPTV Manager integration:
 > **INFO:** If you like to experiment with the IPTV Manager integration, feel free to clone this add-on and add some print statements, or modify the data structures to understand how everything fits together.
 
 ## Contact
-If you would like to discuss the implementation or integration bits, we have [an internal Slack #iptvmanager channel]() on [the Add-ons developer organisation](https://github.com/add-ons).
+If you would like to discuss the implementation or integration bits, we have an internal [Slack #iptvmanager channel](https://kodi-add-ons.slack.com/archives/C01BXL2JKDM) on the [Add-ons developer organisation](https://github.com/add-ons).
 
 Please send your email address to [@michaelarnauts](https://github.com/michaelarnauts) or [@dagwieers](https://github.com/dagwieers) to get an invitation for the Add-ons developer organisation and the Slack channel.
