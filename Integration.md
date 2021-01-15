@@ -158,7 +158,7 @@ The following files have been modified for IPTV Manager integration:
 - [resources/lib/redbull.py](https://github.com/add-ons/plugin.video.redbull.tv/blob/master/resources/lib/redbull.py#L52-L94)  →  *Returns the actual Channels and EPG data lookup*
 - [resources/settings.xml](https://github.com/add-ons/plugin.video.redbull.tv/blob/master/resources/settings.xml)  →  *Enables IPTV Manager discovery and user controls*
 
-If you like to experiment with the IPTV Manager integration, feel free to clone this add-on and add some print statements, or modify the data structures to understand how everything fits together.
+> **INFO:** If you like to experiment with the IPTV Manager integration, feel free to clone this add-on and add some print statements, or modify the data structures to understand how everything fits together.
 
 ## Contact
 If you would like to discuss the implementation or integration bits, we have [an internal Slack #iptvmanager channel]() on [the Add-ons developer organisation](https://github.com/add-ons).
