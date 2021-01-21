@@ -106,7 +106,7 @@ class IPTVManager:
 
     @via_socket
     def send_channels(self):
-        """Return JSON-STREAMS formatted information to IPTV Manager"""
+        """Return JSON-STREAMS formatted python datastructure to IPTV Manager"""
         from resources.lib.channels import CHANNELS
         channels = []
         for entry in CHANNELS:
@@ -120,7 +120,7 @@ class IPTVManager:
 
     @via_socket
     def send_epg(self):
-        """Return JSON-EPG formatted information to IPTV Manager"""
+        """Return JSON-EPG formatted python data structure to IPTV Manager"""
         from resources.lib.tvguide import TVGuide
         return dict(version=1, epg=TVGuide().get_epg_data())
 ```
