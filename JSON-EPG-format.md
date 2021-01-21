@@ -23,9 +23,8 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 
 ## More information
 
-* `start` and `stop`
-  The start and end times for a program is in the ISO-8601 format (`YYYY-MM-DDTHH:MM:SS`or `YYYY-MM-DDTTHH:MM:SS+HH:MM`).
-  If timezone information is missing, than UTC (`Z`) is implied.
+* `start` and `stop`  
+  The start and end times for a program is in the ISO-8601 format (`YYYY-MM-DDTHH:MM:SS`or `YYYY-MM-DDTTHH:MM:SS+HH:MM`). If timezone information is missing, than UTC (`Z`) is implied.
 
 * `credits`  
   An optional list of credits can be supplied for this program. A credit is an object with the property `type` that can be `actor`, `director`, `writer`, `adapter`, `producer`, `composer`, `editor`, `presenter`, `commentator` or `guest`, and a property `name` that contains the name of the person. For the type `actor`, an optional property `role` can be added to give the name of the character that is played.
