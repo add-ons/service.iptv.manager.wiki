@@ -2,18 +2,18 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
 | Name                                                                  | Live | VOD | Author
 |:----------------------------------------------------------------------|:----:|:---:|:----------
-| **Free to use** | | |
+| *Free to use*
 | [Channels DVR](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.channelsdvr) | ✔️  | ✔️  | @Lunatixz
 | [Red Bull TV](https://github.com/add-ons/plugin.video.redbulltv)      | ✔️  | ✔️  | @piejanssens
 | [RegioTV](https://github.com/add-ons/plugin.video.regiotv)            | ✔️  | ❌ | @dagwieers
 | [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio)        | ✔️  | ❌ | @dagwieers
 | [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)              | ✔️  | ✔️  | @dagwieers, @mediaminister
-| **Free registration required** | | |
+| *Free registration required*
 | [Locast](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.locast) | ✔️  | ✔️  | @Lunatixz
 | [Pluto TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) | ✔️  | ✔️  | @Lunatixz
 | [VIER-VIJF-ZES](https://github.com/add-ons/plugin.video.viervijfzes)  | ❌ | ✔️  | @michaelarnauts
 | [VTM GO](https://github.com/add-ons/plugin.video.vtm.go)              | ✔️  | ✔️  | @michaelarnauts
-| **Paid subscription required** | | |
+| *Paid subscription required*
 | [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)     | ✔️  | ✔️  | @Dis90
 | [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) | ✔️  | ✔️  | @michaelarnauts
 | [Yelo](https://github.com/add-ons/plugin.video.yelo)                  | ✔️  | ❌ | @shycoderX
