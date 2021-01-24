@@ -23,6 +23,8 @@ This **Channel manager** is available from:
 
 > **» Kodi settings » PVR & Live TV » General » Channel manager**
 
-From this menu you can enable and disable specific TV and Radio channels. Another alternative is to hide the unwanted channels from:
+From this menu you can enable and disable specific TV and Radio channels.
+
+Another alternative is to hide the unwanted channels from:
 
 > **» Kodi settings » PVR & Live TV » General » Group manager**
