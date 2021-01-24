@@ -17,3 +17,5 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)     | ✔️  | ✔️  | @Dis90
 | [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) | ✔️  | ✔️  | @michaelarnauts
 | [Yelo](https://github.com/add-ons/plugin.video.yelo)                  | ✔️  | ❌ | @shycoderX
+
+> **NOTE:** If your add-on has IPTV Manager support, but is not listed? Feel free to add it.
