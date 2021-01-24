@@ -17,7 +17,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 | `preset`    | No       | The channel's preferred number.
 | `group`     | No       | The group name. Defaults to the name of the Add-on.
 | `radio`     | No       | Defines if this is a Radio channel. Defaults to `false`
-| `kodiprops` | No       | An dictionary with `{ "key": "value" }` pairs to define optional #KODIPROPs.
+| `kodiprops` | No       | A dictionary with `{ "key": "value" }` pairs to define optional #KODIPROPs.
 
 ## More information
 
