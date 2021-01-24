@@ -8,15 +8,16 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
 ## Attributes
 
-| Attribute | Required  | Description
-|-----------|-----------|-----------------------------------------------
-| `name`    | Yes       | The display name of the channel.
-| `stream`  | Yes       | The `plugin://`-endpoint to call to play the live stream.
-| `id`      | No        | A unique id that maps to a key in the JSON-EPG.
-| `logo`    | No        | The logo for the channel.
-| `preset`  | No        | The channel's preferred number.
-| `group`   | No        | The group name. Defaults to the name of the Add-on.
-| `radio`   | No        | Defines if this is a Radio channel. Defaults to `false`
+| Attribute  | Required  | Description
+|------------|-----------|-----------------------------------------------
+| `name`     | Yes       | The display name of the channel.
+| `stream`   | Yes       | The `plugin://`-endpoint to call to play the live stream.
+| `id`       | No        | A unique id that maps to a key in the JSON-EPG.
+| `logo`     | No        | The logo for the channel.
+| `preset`   | No        | The channel's preferred number.
+| `group`    | No        | The group name. Defaults to the name of the Add-on.
+| `radio`    | No        | Defines if this is a Radio channel. Defaults to `false`
+| `kodiprop` | No        | An dictionary with { key: value } pairs to define optional #KODIPROP's.
 
 ## More information
 
@@ -33,6 +34,17 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
   Example: `special://home/addons/plugin.video.example/resources/logos/radio1.png`
 
+* `kodiprop`  
+  This can be used to define additional `#KODIPROP`-lines that will be included in the generated `M3U8`-playlist. They can be used to give additional information to Kodi on how to play these URI's. 
+
+  Example:
+  ```json
+  {
+    "inputstream": "inputstream.ffmpegdirect",
+    "inputstream.ffmpegdirect.is_realtime_stream": "true"
+  }
+  ```
+
 ### Example
 ```json
 {
@@ -44,6 +56,16 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
       "stream": "plugin://plugin.video.example/play/id/vualto_een_geo",
       "logo": "https://example.com/logo/een.png",
       "group": "VRT TV"
+    },
+    {
+      "id": "example.com",
+      "name": "Example channel",
+      "stream": "plugin://plugin.video.example/play/id/example",
+      "logo": "https://example.com/logo/example.png",
+      "kodiprop": {
+        "inputstream": "inputstream.ffmpegdirect",
+        "inputstream.ffmpegdirect.is_realtime_stream": "true"
+      }
     },
     {
       "id": "radio1.be",
