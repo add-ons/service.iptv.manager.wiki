@@ -1,7 +1,5 @@
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
-> **NOTE:** Only add-ons that support broadcasted channels (either as live stream or VOD content through an EPG) can integrate with IPTV Manager.
-
 | Name                                                                  | Live | VOD | Author
 |:----------------------------------------------------------------------|:----:|:---:|:----------
 | *Free to use*
@@ -20,4 +18,5 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) | ✔️  | ✔️  | @michaelarnauts
 | [Yelo](https://github.com/add-ons/plugin.video.yelo)                  | ✔️  | ❌ | @shycoderX
 
-> **NOTE:** Does your Kodi add-on have IPTV Manager support, but is not listed? Feel free to add it.
+> **NOTE:** Only add-ons that support broadcasted channels (either as live stream or VOD content through an EPG) can integrate with IPTV Manager.
+> Does your Kodi add-on have IPTV Manager support, but is not listed? Feel free to add it.
