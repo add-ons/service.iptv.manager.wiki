@@ -30,7 +30,13 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
   Example: `plugin://plugin.video.example/play/id/vualto_een_geo`
 
 * `logo`  
-  This can be an URL to an online image, or a `special://`-URI for a logo embedded in the Add-on itself.  
+  When not provided, the logo defaults to the logo of your add-on
+
+  This can be one of the following:
+  - a `special://`-URI for a logo embedded in the add-on itself
+  - a `resource://`-URI for a logo embedded in a Resource add-on
+  - a URL to an online image (`http://` or `https://`)
+  - an absolute path to a file
 
   Example: `special://home/addons/plugin.video.example/resources/logos/radio1.png`
 
