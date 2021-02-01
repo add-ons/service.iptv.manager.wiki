@@ -1,6 +1,6 @@
 IPTV Manager supports channel presets coming from the add-on.
 
-> **NOTE:** We no longer think this is a viable idea. Now that we have experienced the situation where we have multiple add-ons providing the exact same channel (in some cases we had 4x the same channel) the numbering spins out of control. These channels also may have different quality, latency, functionality (live vs VOD) so there is no single preferred way to pick one over the other, and you cannot hand out the same preset for the same channel. So this is a bit moot. Nice idea, impossible to do in practice :disappointed: 
+> **NOTE:** We no longer think this is a viable idea. Now that we have experienced the situation where we have multiple add-ons providing the exact same channel (in some cases we had 4x the same channel) the numbering spins out of control. These channels also may have different quality, latency, functionality (live vs VOD) so there is no single preferred way to pick one over the other, and some add-ons offer regional and international channels. So all this is a bit moot. Nice idea, impossible to do in practice :disappointed: 
 
 > **NOTE:** Presets can still be useful in those cases where a region has a defined order of preference, but this is something regional add-ons will have to work together to find a common standard. As is shown below for the Flanders region.
 
