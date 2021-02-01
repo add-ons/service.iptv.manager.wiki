@@ -20,9 +20,9 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |    1 | één                   | een.be        | VRT       |       2 |        1 |             1 |
 |    2 | Canvas                | canvas.be     | VRT       |       4 |        2 |             2 |
 |    3 | VTM                   | vtm.be        | DPG Media |       1 |        3 |             3 |
-|    4 | VIER                  | vier.be       | SBS BE    |       3 |        4 |             4 |
-|    5 | VIJF                  | vijf.be       | SBS BE    |       6 |        5 |             6 |
-|    6 | ZES                   | zes.be        | SBS BE    |      14 |       16 |             9 |
+|    4 | Play4                 | play4.be      | SBS BE    |       3 |        4 |             4 |
+|    5 | Play5                 | play5.be      | SBS BE    |       6 |        5 |             6 |
+|    6 | Play6                 | play6.be      | SBS BE    |      14 |       16 |             9 |
 |    7 | VTM 2                 | vtm2.be       | DPG Media |       5 |        6 |             5 |
 |    8 | VTM 3                 | vtm3.be       | DPG Media |       7 |        7 |             7 |
 |    9 | VTM 4                 | vtm4.be       | DPG Media |       9 |        8 |             8 |
