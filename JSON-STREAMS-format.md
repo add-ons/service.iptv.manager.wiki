@@ -54,7 +54,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 
   If you wish to have multiple groups offered by your add-on, please add the add-on name in the group name as well.
 
-* `radio`
+* `radio`  
   Set this to `true` in case this channel is a Radio channel.
   When not provided, the channel is a TV channel (and it will default to `false`).
 
