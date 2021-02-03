@@ -103,3 +103,8 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
   ]
 }
 ```
+
+### Useful references
+The following links may help you understand the original M3U8 format and the kodi adaptations:
+- [M3U8 wikipedia page](https://en.wikipedia.org/wiki/M3U)
+- [PVR IPTV Simple MU38 adaptations](https://kodi.wiki/view/Add-on:PVR_IPTV_Simple_Client)
