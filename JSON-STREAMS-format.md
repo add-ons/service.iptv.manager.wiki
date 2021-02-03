@@ -15,7 +15,7 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
 | `id`        | No       | A unique id that maps to a key in the JSON-EPG.
 | `logo`      | No       | The logo for the channel. Defaults to the add-on logo.
 | `preset`    | No       | The channel's preferred number.
-| `group`     | No       | The group name. Defaults to the name of the add-on.
+| `group`     | No       | A (list of) group name(s). The name of the add-on is always added by IPTV Manager.
 | `radio`     | No       | Defines if this is a Radio channel. Defaults to `false`
 | `kodiprops` | No       | A dictionary with `{ "key": "value" }` pairs to define optional #KODIPROPs.
 
@@ -49,10 +49,9 @@ The JSON structure for the playlist is a list of dictionaries, with each diction
   The preset of a channel is only relevant in a regional context and therefore not very useful.
 
 * `group`  
-  This is the name of the group this channel belongs to.
-  When not provided, the group name will be set as the add-on name.
+  This is a list of group names this channel belongs to.
 
-  If you wish to have multiple groups offered by your add-on, please add the add-on name in the group name as well.
+  IPTV Manager will always add the add-on name as a group name, so you do not have to do this yourself.
 
 * `radio`  
   Set this to `true` in case this channel is a Radio channel.
