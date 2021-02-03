@@ -158,4 +158,4 @@ The key used in the `epg` dictionary should be the same as the `id` of the chann
 -->
 
 ### Useful references
-- https://github.com/AlekSi/xmltv/blob/master/xmltv.dtd
+- [XMLTV DTD](https://github.com/AlekSi/xmltv/blob/master/xmltv.dtd) definition
