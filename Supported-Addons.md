@@ -3,6 +3,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | Name                                                                  | Live | VOD | Author
 |:----------------------------------------------------------------------|:----:|:---:|:----------
 | *Free to use*
+| [Catch-up TV & More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore) | ✔️  | ✔️  | @sy6sy2 @wwark
 | [Channels DVR](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.channelsdvr) | ✔️  | ✔️  | @Lunatixz
 | [HDHomerun Simple](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.hdhomerun.simple) | ✔️  | ✔️  | @Lunatixz
 | [Red Bull TV](https://github.com/add-ons/plugin.video.redbulltv)      | ✔️  | ✔️  | @piejanssens
