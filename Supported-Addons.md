@@ -4,6 +4,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 |:----------------------------------------------------------------------|:----:|:---:|:----------
 | *Free to use*
 | [Channels DVR](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.channelsdvr) | ✔️  | ✔️  | @Lunatixz
+| [HDHomerun Simple](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.hdhomerun.simple) | ✔️  | ✔️  | @Lunatixz
 | [Red Bull TV](https://github.com/add-ons/plugin.video.redbulltv)      | ✔️  | ✔️  | @piejanssens
 | [RegioTV](https://github.com/add-ons/plugin.video.regiotv)            | ✔️  | ❌ | @dagwieers
 | [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)              | ✔️  | ✔️  | @dagwieers, @mediaminister
