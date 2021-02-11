@@ -1,24 +1,24 @@
 Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 
-| Name                                                                  | Live | VOD | Author
-|:----------------------------------------------------------------------|:----:|:---:|:----------
+| Name                                                                       | Live | VOD | Author
+|:---------------------------------------------------------------------------|:----:|:---:|:----------
 | *Free to use*
-| [Catch-up TV & More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore) | ✔️  | ✔️  | @sy6sy2 @wwark
-| [Channels DVR](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.channelsdvr) | ✔️  | ✔️  | @Lunatixz	
-| [HDHomerun Simple](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.hdhomerun.simple) | ✔️  | ✔️  | @Lunatixz
-| [Red Bull TV](https://github.com/add-ons/plugin.video.redbulltv)      | ✔️  | ✔️  | @piejanssens
-| [RegioTV](https://github.com/add-ons/plugin.video.regiotv)            | ✔️  | ❌ | @dagwieers
-| [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)              | ✔️  | ✔️  | @dagwieers, @mediaminister
-| [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio)        | ✔️  | ❌ | @dagwieers
+| 🌍️ [Catch-up TV & More](https://github.com/Catch-up-TV-and-More/plugin.video.catchuptvandmore) | ✔️  | ✔️  | @sy6sy2 @wwark
+| 🌍️ [Channels DVR](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.channelsdvr) | ✔️  | ✔️  | @Lunatixz	
+| 🌍️ [HDHomerun Simple](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.hdhomerun.simple) | ✔️  | ✔️  | @Lunatixz
+| 🌍️ [Red Bull TV](https://github.com/add-ons/plugin.video.redbulltv)        | ✔️  | ✔️  | @piejanssens
+| 🇧🇪 [RegioTV](https://github.com/add-ons/plugin.video.regiotv) ️             | ✔️  | ❌ | @dagwieers
+| 🇧🇪 [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)️                | ✔️  | ✔️  | @dagwieers, @mediaminister
+| 🇧🇪 [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) ️         | ✔️  | ❌ | @dagwieers
 | *Free, registration required*
-| [GoPlay](https://github.com/add-ons/plugin.video.viervijfzes)         | ❌ | ✔️  | @michaelarnauts
-| [Locast](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.locast) | ✔️  | ✔️  | @Lunatixz	
-| [Pluto TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) | ✔️  | ✔️  | @Lunatixz
-| [VTM GO](https://github.com/add-ons/plugin.video.vtm.go)              | ✔️  | ✔️  | @michaelarnauts
+| 🇧🇪 [GoPlay](https://github.com/add-ons/plugin.video.viervijfzes)           | ❌ | ✔️  | @michaelarnauts
+| 🇺🇸 [Locast](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.locast) | ✔️  | ✔️  | @Lunatixz	
+| 🌍️ [Pluto TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) | ✔️  | ✔️  | @Lunatixz
+| 🇧🇪 [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) ️               | ✔️  | ✔️  | @michaelarnauts
 | *Paid subscription required*
-| [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)     | ✔️  | ✔️  | @Dis90
-| [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen) | ✔️  | ✔️  | @michaelarnauts
-| [Yelo](https://github.com/add-ons/plugin.video.yelo)                  | ✔️  | ❌ | @shycoderX
+| 🌍️ [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)       | ✔️  | ✔️  | @Dis90
+| 🇧🇪 [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)   ️| ✔️  | ✔️  | @michaelarnauts
+| 🇧🇪 [Yelo](https://github.com/add-ons/plugin.video.yelo) ️                   | ✔️  | ❌ | @shycoderX
 
 > **NOTE:** Only add-ons that support broadcasted channels (either as live stream or VOD content through an EPG) can integrate with IPTV Manager.
 > Does your Kodi add-on have IPTV Manager support, but is not listed? Feel free to add it.
