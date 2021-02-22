@@ -1,5 +1,11 @@
 A list of common problems and known solutions.
 
+## The TV Guide contains programs from a different channel, or is missing information
+There seems to be an issue in Kodi that sometimes can corrupt the TV Guide data. A simple solution for this is to clear the internal TV Guide data that Kodi keeps. In case you suspect this may be the issue, go to:
+
+> **» Kodi settings » PVR & Live TV » General » Clear data**
+
+
 ## How can I install a missing pvr.iptvsimple add-on?
 The **pvr.iptvsimple** add-on is a binary Kodi add-on. On many systems binary add-ons ship with Kodi, but on more generic Linux platforms binary add-ons ship as separate OS packages. If Kodi reports that **pvr.iptvsimple** is missing from your system, please install one of the below packages:
 
