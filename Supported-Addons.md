@@ -17,6 +17,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | 🇧🇪 [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) ️               | ✔️  | ✔️  | @michaelarnauts
 | *Paid subscription required*
 | 🌍️ [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)       | ✔️  | ✔️  | @Dis90
+| 🇫🇷 [Orange TV France](https://github.com/BreizhReloaded/plugin.video.orange.fr) | ✔️ | ✔️ | @BreizhReloaded
 | 🇧🇪 [TV Vlaanderen](https://github.com/add-ons/plugin.video.tvvlaanderen)   ️| ✔️  | ✔️  | @michaelarnauts
 | 🇧🇪 [Yelo](https://github.com/add-ons/plugin.video.yelo) ️                   | ✔️  | ❌ | @shycoderX
 
