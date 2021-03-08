@@ -39,7 +39,7 @@ the EPG data and reply JSON-structured information ([[JSON-STREAMS format]] for 
 
 When an exception occurs, the Add-on should not send any data and simply close the socket again. IPTV Manager will see this and knows that something went wrong and can continue.
 
-**IMPORTANT**: Beware that if your add-on requires credentials in order to return the channel or EPG data, it **must not** show a pop-up to request for credentials. This could lead to confusing or unworkable situations where people get sudden pop-ups for credentials unrelated to what they are doing.
+**IMPORTANT**: Beware that if your add-on requires credentials in order to return the channel or EPG data, it **must not** show a pop-up to request for credentials. This could lead to confusing or unworkable situations where people get sudden pop-ups for credentials unrelated to what they are doing. Logging an error and closing the socket should be sufficient.
 
 ## Example code
 An add-on wanting to implement IPTV Manager support can use the below examples:
