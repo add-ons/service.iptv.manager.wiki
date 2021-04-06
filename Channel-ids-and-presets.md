@@ -22,15 +22,15 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |    3 | VTM                   | vtm.be        | DPG Media |       1 |        3 |             3 |
 |    4 | Play4                 | play4.be      | SBS BE    |       3 |        4 |             4 |
 |    5 | Play5                 | play5.be      | SBS BE    |       6 |        5 |             6 |
-|    6 | Play6                 | play6.be      | SBS BE    |      14 |       16 |             9 |
+|    6 | Play6                 | play6.be      | SBS BE    |      14 |       15 |             9 |
 |    7 | VTM 2                 | vtm2.be       | DPG Media |       5 |        6 |             5 |
 |    8 | VTM 3                 | vtm3.be       | DPG Media |       7 |        7 |             7 |
 |    9 | VTM 4                 | vtm4.be       | DPG Media |       9 |        8 |             8 |
-|   10 | CAZ 2                 | caz2.be       | DPG Media |      23 |       18 |            10 |
+|   10 | VTM Gold              | caz2.be       | DPG Media |      23 |       18 |            10 |
 |   11 | Ketnet Jr             | ketnetjr.be   | VRT       |     N/A |      N/A |           N/A |
 |   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |            12 |
 |   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |            11 |
-|   17 | Play7                 | play7.be      | SBS BE    |       ? |        ? |             ? |
+|   17 | Play7                 | play7.be      | SBS BE    |      21 |       16 |            13 |
 |    ? | BVN                   | bvn.be        |           |     N/A |      N/A |            19 |
 |   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |               |
 |   21 | XITE                  | xite.be       |           |      44 |      N/A |               |
@@ -84,6 +84,6 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |  951 | VRT Events                    | vrtevents.be               | VRT       |     N/A |      N/A |               |
 
 Problem is that the known cable providers have different (sometimes inane) conventions.
-- [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/downloads/TEL-TVBox-VLNL-D20-200dpi-v2.pdf) *-- 2020*
-- [Proximus](https://www.proximus.be/dam/jcr:810fbecd-d01e-4c11-836e-73cdae9ef3ca/cdn/sites/support/en/pdf/tv-channels-flanders-nl~2020-04-02-16-06-07~cache.pdf) *-- 2020*
-- [TV Vlaanderen](https://m7cdn.io//tvvlaanderen/pdfs/zenderlijsten/zenderlijst-tv-vlaanderen-satelliet.pdf) *-- 2020*
+- [Telenet](https://www2.telenet.be/content/dam/www-telenet-be/klantenservice/downloads/TEL-TVBox-VL-A21-v3.pdf) *-- 2021*
+- [Proximus](https://www.proximus.be/dam/jcr:810fbecd-d01e-4c11-836e-73cdae9ef3ca/cdn/sites/support/en/pdf/tv-channels-flanders-nl~2020-04-02-16-06-07~cache.pdf) *-- 2021*
+- [TV Vlaanderen](https://m7cdn.io//tvvlaanderen/pdfs/zenderlijsten/zenderlijst-tv-vlaanderen-satelliet.pdf) *-- 2021*
