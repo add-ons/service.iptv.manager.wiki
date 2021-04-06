@@ -30,6 +30,7 @@ Over time we would like to see the presets end up in a channel preset profile pe
 |   11 | Ketnet Jr             | ketnetjr.be   | VRT       |     N/A |      N/A |           N/A |
 |   12 | Ketnet                | ketnet.be     | VRT       |      12 |       12 |            12 |
 |   13 | VTM Kids              | vtmkids.be    | DPG Media |      34 |       33 |            11 |
+|   17 | Play7                 | play7.be      | SBS BE    |       ? |        ? |             ? |
 |    ? | BVN                   | bvn.be        |           |     N/A |      N/A |            19 |
 |   20 | Q-music               | qmusic.be     | DPG Media |      39 |      N/A |               |
 |   21 | XITE                  | xite.be       |           |      44 |      N/A |               |
