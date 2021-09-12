@@ -10,6 +10,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | 🇧🇪 [RegioTV](https://github.com/add-ons/plugin.video.regiotv) ️             | ✔️  | ❌ | @dagwieers
 | 🇧🇪 [VRT NU](https://github.com/add-ons/plugin.video.vrt.nu)️                | ✔️  | ✔️  | @dagwieers, @mediaminister
 | 🇧🇪 [VRT Radio](https://github.com/add-ons/plugin.audio.vrt.radio) ️         | ✔️  | ❌ | @dagwieers
+| 🇨🇦 [CBC](https://github.com/micahg/plugin.video.cbc) | ✔️  | ❌ | @micahg
 | *Free, registration required*
 | 🇧🇪 [GoPlay](https://github.com/add-ons/plugin.video.viervijfzes)           | ❌ | ✔️  | @michaelarnauts
 | 🇺🇸 [Locast](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.locast) | ✔️  | ✔️  | @Lunatixz	
