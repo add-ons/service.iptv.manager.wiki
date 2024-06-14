@@ -17,6 +17,7 @@ Here is a list of known Kodi add-ons that integrate with **IPTV Manager**.
 | 🇺🇸 [Locast](https://github.com/Lunatixz/KODI_Addons/blob/master/plugin.video.locast) | ✔️  | ✔️  | @Lunatixz	
 | 🌍️ [Pluto TV](https://github.com/Lunatixz/KODI_Addons/tree/master/plugin.video.plutotv) | ✔️  | ✔️  | @Lunatixz
 | 🇧🇪 [VTM GO](https://github.com/add-ons/plugin.video.vtm.go) ️               | ✔️  | ✔️  | @michaelarnauts
+| 🇬🇧 ️[viwX](https://github.com/dimkroon/itvx-for-kodi)                       | ✔️  | ✔️  | @dimkroon
 | *Paid subscription required*
 | 🌍️ [Discovery+](https://github.com/Dis90/plugin.video.discoveryplus)       | ✔️  | ✔️  | @Dis90
 | 🇫🇷 [Orange TV France](https://github.com/BreizhReloaded/plugin.video.orange.fr) | ✔️ | ❌ | @BreizhReloaded
